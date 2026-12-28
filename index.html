@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Songbook</title>
-<meta name="claude:search" content="A phone songbook app for a parish community. You search songs by number, title, first line or any word in the lyrics, open a song in large readable text, mark favourites, and add or edit songs yourself. Red, purple and white, like an icon-painted hymnal cover.">
+<meta name="claude:search" content="A phone songbook app for a parish community. You search songs by number, title, first line or any word in the lyrics, open a song in large readable text with chords above the words, change the key, mark favourites, read the book's introduction and indexes, and add or edit songs yourself. Red, purple and white, like an icon-painted hymnal cover.">
 <meta name="theme-color" content="#8c1d24">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -14,16 +14,16 @@
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#121018);--ink:light-dark(#17141c,#f2eef6);--soft:light-dark(#5d5866,#b7b0c2);
---red:light-dark(#8c1d24,#c8444c);--pur:light-dark(#33208a,#8f7cf0);--line:light-dark(#e6e1ea,#2b2735);--card:light-dark(#f7f4f9,#1b1823)}
+--red:light-dark(#8c1d24,#e0646b);--pur:light-dark(#33208a,#a596ff);--line:light-dark(#e6e1ea,#2b2735);--card:light-dark(#f7f4f9,#1b1823)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
 button,input,textarea,select{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--pur);outline-offset:2px}
-header{background:var(--red);color:#fff;padding:14px 16px 16px;position:sticky;top:0;z-index:5}
+header{background:#8c1d24;color:#fff;padding:14px 16px 16px;position:sticky;top:0;z-index:5}
 .top{display:flex;align-items:center;gap:10px;max-width:760px;margin:auto}
-h1{font:700 26px/1.05 "Cinzel",serif;margin:0;flex:1}
+h1{font:700 24px/1.05 "Cinzel",serif;margin:0;flex:1}
 h1 small{display:block;font:600 13px/1.3 "Source Sans 3",sans-serif;opacity:.85;margin-top:4px}
 .ib{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:12px;min-width:44px;height:44px;padding:0 12px;font-weight:600}
 .search{max-width:760px;margin:12px auto 0;position:relative}
@@ -32,41 +32,63 @@ h1 small{display:block;font:600 13px/1.3 "Source Sans 3",sans-serif;opacity:.85;
 main{max-width:760px;margin:auto;padding:12px 16px 90px}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 12px}
 .tabs button{border:1px solid var(--line);background:var(--bg);border-radius:999px;min-height:40px;padding:0 14px;font-size:15px}
-.tabs button[aria-pressed=true]{background:var(--pur);border-color:var(--pur);color:#fff}
+.tabs button[aria-pressed=true]{background:#33208a;border-color:#33208a;color:#fff}
 .count{color:var(--soft);font-size:14px;margin:0 0 6px}
 ul{list-style:none;margin:0;padding:0}
-li button.row{display:flex;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 2px;align-items:flex-start}
+.row{display:flex;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 2px;align-items:flex-start}
+.row.off{opacity:.62;cursor:default}
 .num{flex:none;width:44px;height:44px;border-radius:50%;background:var(--card);color:var(--red);display:grid;place-items:center;font-weight:700;font-size:15px}
 .rt{font-weight:700;display:block}
 .rs{color:var(--soft);font-size:15px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 mark{background:light-dark(#efe7ff,#3a2d6e);color:inherit;border-radius:3px}
 .empty{background:var(--card);border-radius:18px;padding:22px;margin-top:8px}
-.empty h2{font:700 24px/1.1 "Cinzel",serif;color:var(--red);margin:0 0 8px}
-.fab{position:fixed;right:18px;bottom:18px;background:var(--pur);color:#fff;border:0;border-radius:18px;height:56px;padding:0 22px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:4}
+.empty h2,.pg h2,.song h2{font:700 26px/1.12 "Cinzel",serif;color:var(--red);margin:6px 0 8px}
+.fab{position:fixed;right:18px;bottom:18px;background:#33208a;color:#fff;border:0;border-radius:18px;height:56px;padding:0 22px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:4}
 .view{display:none}.view.on{display:block}
-.song h2{font:700 28px/1.1 "Cinzel",serif;color:var(--red);margin:6px 0 4px}
 .meta{color:var(--soft);font-size:15px;margin:0 0 14px}
-.lyr{white-space:pre-wrap;font-size:var(--fs,20px);line-height:1.6}
-.lyr .ch{color:var(--pur);font-weight:700}
-.bar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px}
+.lyr{font-size:var(--fs,20px);line-height:1.5}
+.ln{white-space:pre-wrap;min-height:1.2em}
+.ln.cl{margin-top:.35em}
+.seg{display:inline-block;vertical-align:bottom;white-space:pre}
+.seg b{display:block;color:var(--pur);font-weight:700;font-size:.78em;line-height:1.15;min-height:1.15em}
+.chl{color:var(--pur);font-weight:700;font-size:.85em}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px;align-items:center}
 .bar button,.btn{border:1px solid var(--line);background:var(--card);border-radius:12px;min-height:44px;padding:0 14px;font-weight:600}
-.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+.btn.main{background:#8c1d24;border-color:#8c1d24;color:#fff}
 .btn.del{color:var(--red)}
+.key{display:inline-flex;align-items:center;gap:6px;color:var(--soft);font-size:15px}
 label{display:block;font-weight:600;margin:14px 0 4px}
-.form input,.form textarea,.form select{width:100%;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;font-size:16px}
-.form textarea{min-height:300px;line-height:1.5}
+.form input,.form textarea{width:100%;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;font-size:16px}
+.form textarea{min-height:300px;line-height:1.5;font-family:ui-monospace,Menlo,monospace;font-size:15px}
 .hint{color:var(--soft);font-size:14px;margin:4px 0 0}
 .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px}
 .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#17141c;color:#fff;padding:10px 16px;border-radius:12px;font-size:15px;display:none;z-index:9}
 dialog{border:0;border-radius:18px;padding:20px;max-width:520px;width:calc(100% - 32px);background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:rgba(0,0,0,.45)}
-@media(prefers-reduced-motion:no-preference){li button.row{transition:background .15s}li button.row:active{background:var(--card)}}
+.pg .txt{white-space:pre-wrap;font-size:var(--fs,18px);line-height:1.6}
+.cover{background:#8c1d24;color:#fff;border-radius:18px;padding:40px 22px;text-align:center}
+.cover b{display:block;font:700 34px/1.05 "Cinzel",serif}
+.cover span{display:block;margin-top:10px;font-weight:600}
+.cover i{display:block;margin-top:26px;font-style:normal;font-size:22px;font-weight:700}
+.ix h3{font-size:16px;margin:22px 0 4px;color:var(--red)}
+.ix h4{font-size:15px;margin:14px 0 4px;color:var(--soft)}
+.ix .note{color:var(--soft);font-size:14px;margin:12px 0}
+.ref{display:block;color:var(--soft);font-size:13px;font-weight:400}
+.in{color:var(--pur)}
+.scroll{overflow-x:auto}
+table.tc{border-collapse:collapse;font-size:14px;margin:6px 0 16px}
+.tc td{border:1px solid var(--line);padding:6px 8px;white-space:nowrap}
+.tc td:first-child{font-weight:700;color:var(--red);position:sticky;left:0;background:var(--bg)}
+.tc tr.hi td{background:light-dark(#efe7ff,#2c2350)}
+.imgs img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);margin:8px 0;background:#fff}
+.pill{display:inline-block;font-size:12px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-left:6px;font-weight:600;vertical-align:middle}
+@media(prefers-reduced-motion:no-preference){.row{transition:background .15s}.row:active{background:var(--card)}}
 </style>
 </head>
 <body>
 <header>
   <div class="top">
-    <h1>He Rose from Death<small>Songbook · search every song</small></h1>
+    <h1 id="bookTitle">Songbook<small>Search every song</small></h1>
     <button class="ib" id="menuBtn" aria-label="Menu">⋯</button>
   </div>
   <div class="search" id="searchWrap">
@@ -82,17 +104,18 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     <ul id="list"></ul>
     <div class="empty" id="empty" hidden>
       <h2>No songs yet</h2>
-      <p>This songbook fills up as songs are added. Tap <b>Add song</b> to type one in, or paste a song list someone shared with you from the menu (⋯ then Import).</p>
+      <p>To load the songbook, tap the menu (⋯), then <b>Import songs</b>, and pick the songbook file you were sent. You can also tap <b>Add song</b> to type one in yourself.</p>
       <p class="hint">Search looks through numbers, titles, first lines and every word of the lyrics, and it ignores accents and punctuation.</p>
     </div>
   </section>
 
   <section class="view song" id="songView">
     <div class="bar">
-      <button id="back">← Songs</button>
+      <button id="back">← Back</button>
       <button id="smaller" aria-label="Smaller text">A−</button>
       <button id="bigger" aria-label="Bigger text">A+</button>
       <button id="chordsBtn">Chords: on</button>
+      <span class="key" id="keyBox"><button id="down" aria-label="Key down">♭</button><span id="keyLbl">Key</span><button id="up" aria-label="Key up">♯</button></span>
       <button id="favBtn">☆ Favourite</button>
       <button id="editBtn">Edit</button>
     </div>
@@ -101,8 +124,13 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     <div class="lyr" id="sLyr"></div>
   </section>
 
+  <section class="view pg" id="pageView">
+    <div class="bar"><button id="pBack">← Back</button><button id="pSmaller" aria-label="Smaller text">A−</button><button id="pBigger" aria-label="Bigger text">A+</button></div>
+    <div id="pBody"></div>
+  </section>
+
   <section class="view form" id="editView">
-    <h2 style="font:700 26px/1.1 'Cinzel',serif;color:var(--red);margin:6px 0">Song</h2>
+    <h2 style="font:700 24px/1.1 'Cinzel',serif;color:var(--red);margin:6px 0">Song</h2>
     <form id="form">
       <div class="grid2">
         <div><label for="fNum">Number</label><input id="fNum" inputmode="numeric" placeholder="e.g. 12"></div>
@@ -114,8 +142,8 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
       <label for="fRef">Source or note</label>
       <input id="fRef" placeholder="e.g. Psalm 23, or page 45">
       <label for="fLyr">Words</label>
-      <textarea id="fLyr" placeholder="Type or paste the words here.&#10;&#10;Put chords in square brackets on their own lines, like:&#10;[Am        Dm]"></textarea>
-      <p class="hint">Lines that hold only chords in square brackets, such as [Am  Dm  E], show in purple and can be hidden.</p>
+      <textarea id="fLyr" placeholder="Type or paste the words here.&#10;&#10;Put chords on their own line in square brackets, spaced so each chord sits over its word:&#10;[   Am        Dm]&#10;C. Glory to God in the highest"></textarea>
+      <p class="hint">A line that holds only chords in square brackets is shown above the line under it, and can be hidden or moved to another key.</p>
       <div class="bar">
         <button type="submit" class="btn main">Save song</button>
         <button type="button" class="btn" id="cancel">Cancel</button>
@@ -132,18 +160,18 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
   <h2 style="margin:0 0 6px">Songbook</h2>
   <p class="hint" id="stats"></p>
   <div class="bar" style="flex-direction:column;align-items:stretch">
-    <button class="btn" id="expBtn">Export all songs (to share or back up)</button>
     <button class="btn" id="impBtn">Import songs</button>
+    <button class="btn" id="expBtn">Export my songs (to share or back up)</button>
     <button class="btn" id="closeMenu">Close</button>
   </div>
-  <p class="hint">Songs are kept on this phone. Export now and then so a lost or reset phone does not lose them.</p>
+  <p class="hint">Songs are kept on this phone. Export now and then so a lost or reset phone does not lose the songs you added yourself.</p>
 </dialog>
 
 <dialog id="io">
   <h2 style="margin:0 0 6px" id="ioTitle"></h2>
   <p class="hint" id="ioHint"></p>
-  <textarea id="ioText" style="width:100%;min-height:200px;border:1px solid var(--line);border-radius:12px;padding:10px;font-size:14px;background:var(--card)"></textarea>
-  <input type="file" id="ioFile" accept=".json,application/json,text/plain" style="margin:8px 0">
+  <input type="file" id="ioFile" accept=".json,application/json,text/plain" style="margin:10px 0">
+  <textarea id="ioText" aria-label="Song list text" style="width:100%;min-height:160px;border:1px solid var(--line);border-radius:12px;padding:10px;font-size:14px;background:var(--card)"></textarea>
   <div class="bar">
     <button class="btn main" id="ioGo"></button>
     <button class="btn" id="ioDl">Save as file</button>
@@ -153,128 +181,214 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
 
 <script>
 {
-const KEY='songbook.v1', PREF='songbook.prefs';
+const KEY='songbook.v1', PREF='songbook.prefs', PAGES='songbook.pages', BOOK='songbook.book';
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9ñ\s]/g,' ').replace(/\s+/g,' ').trim();
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
-const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{toast('Could not save on this phone')}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{toast('Not enough space on this phone to save');return false}};
 
-let songs=load(KEY,[]);
-let prefs=Object.assign({fs:20,chords:true,tab:'All'},load(PREF,{}));
-let cur=null, editing=null;
+let songs=load(KEY,[]), pages=load(PAGES,[]), book=load(BOOK,'');
+let prefs=Object.assign({fs:20,chords:true,tab:'All',tr:{}},load(PREF,{}));
+if(!prefs.tr)prefs.tr={};
+let cur=null, editing=null, from='listView', curPage=null;
 
-function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display='none',2200)}
-const byNum=(a,b)=>(parseFloat(a.num)||1e9)-(parseFloat(b.num)||1e9)||a.title.localeCompare(b.title);
-const firstLine=s=>(s.lyrics||'').split('\n').map(l=>l.trim()).find(l=>l&&!/^\[[^\]]*\]$/.test(l))||'';
+function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display='none',2400)}
+const pnum=n=>{const m=String(n??'').match(/^(\d+)([a-z]?)/i);return m?+m[1]+(m[2]?(m[2].toLowerCase().charCodeAt(0)-96)/100:0):1e9};
+const byNum=(a,b)=>pnum(a.num)-pnum(b.num);
+const isChord=l=>/^\s*\[[^\]]*\]\s*$/.test(l);
+const firstLine=s=>(s.lyrics||'').split('\n').map(l=>l.trim()).find(l=>l&&!isChord(l)&&!/^capo\b/i.test(l))||'';
+const alpha=()=>pages.find(p=>p.kind==='alpha')?.items||[];
 
+function head(){$('bookTitle').innerHTML=esc(book||'Songbook')+'<small>'+(songs.length?songs.length+' songs · search every song':'Search every song')+'</small>'}
 function show(v){for(const s of document.querySelectorAll('.view'))s.classList.toggle('on',s.id===v);
   $('addBtn').style.display=v==='listView'?'':'none';$('searchWrap').style.display=v==='listView'?'':'none';scrollTo(0,0)}
 
-function tabs(){
-  const cats=[...new Set(songs.map(s=>s.cat).filter(Boolean))].sort();
-  const all=['All','Favourites',...cats];
-  if(!all.includes(prefs.tab))prefs.tab='All';
-  $('tabs').innerHTML=songs.length?all.map(c=>`<button aria-pressed="${c===prefs.tab}" data-c="${esc(c)}">${esc(c)}</button>`).join(''):'';
-  $('cats').innerHTML=cats.map(c=>`<option value="${esc(c)}">`).join('');
+// match a title from the book's index to a song in the app
+const wset=s=>new Set(norm(s).split(' ').filter(w=>w.length>2));
+function findSong(title,page){
+  const c=songs.filter(s=>String(s.num).toLowerCase()===String(page).toLowerCase());
+  if(c.length<2)return c[0];
+  const w=wset(title);let best=c[0],sc=-1;
+  for(const s of c){let n=0;for(const x of wset(s.title))if(w.has(x))n++;if(n>sc){sc=n;best=s}}
+  return best;
 }
 
-function hl(text,words){let h=esc(text);for(const w of words){if(w.length<2)continue;
+function tabs(){
+  const cats=[...new Set(songs.map(s=>s.cat).filter(Boolean))].sort();
+  const all=['All','Favourites',...(pages.length?['Book']:[]),...cats];
+  if(!all.includes(prefs.tab))prefs.tab='All';
+  $('tabs').innerHTML=(songs.length||pages.length)?all.map(c=>`<button aria-pressed="${c===prefs.tab}" data-c="${esc(c)}">${esc(c)}</button>`).join(''):'';
+  $('cats').innerHTML=cats.map(c=>`<option value="${esc(c)}">`).join('');
+}
+function hl(text,ws){let h=esc(text);for(const w of ws){if(w.length<2)continue;
   h=h.replace(new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>')}return h}
+const row=(num,title,sub,attr,off)=>`<li><button class="row${off?' off':''}" ${attr}><span class="num">${esc(num||'·')}</span><span><span class="rt">${title}</span><span class="rs">${sub}</span></span></button></li>`;
+const KIND={cover:'Cover',text:'Read',alpha:'Tap a title to open the song',analytic:'Songs by Bible passage and by use',chart:'Find a chord in another key',images:'Guitar fingering for each chord'};
 
 function render(){
-  tabs();
-  const q=norm($('q').value), words=q?q.split(' '):[];
-  let list=songs.filter(s=>prefs.tab==='All'||(prefs.tab==='Favourites'?s.fav:s.cat===prefs.tab));
-  let rows=list.map(s=>{
-    if(!words.length)return{s,score:0};
+  head();tabs();
+  const q=norm($('q').value), ws=q?q.split(' '):[];
+  $('empty').hidden=songs.length>0||pages.length>0;
+  if(prefs.tab==='Book'&&!ws.length){
+    $('count').textContent='The front pages of the book';
+    $('list').innerHTML=pages.map((p,i)=>row(i+1,esc(p.title),esc(KIND[p.kind]||''),`data-p="${esc(p.id)}"`)).join('');return;
+  }
+  const list=songs.filter(s=>prefs.tab==='All'||prefs.tab==='Book'||(prefs.tab==='Favourites'?s.fav:s.cat===prefs.tab));
+  const rows=list.map(s=>{
+    if(!ws.length)return{s,score:0};
     const num=norm(s.num),title=norm(s.title),body=norm(s.lyrics+' '+s.ref+' '+s.cat);
-    if(!words.every(w=>num===w||title.includes(w)||body.includes(w)))return null;
-    let score=0;if(num===q)score-=100;if(title.startsWith(q))score-=50;if(title.includes(q))score-=20;
+    if(!ws.every(w=>num===w||title.includes(w)||body.includes(w)))return null;
+    let score=0;if(num===q)score-=100;if(title.startsWith(q))score-=50;if(title.includes(q))score-=20;if(ws.every(w=>title.includes(w)))score-=10;
     return{s,score};
   }).filter(Boolean);
   rows.sort((a,b)=>a.score-b.score||byNum(a.s,b.s));
-  $('empty').hidden=songs.length>0;
-  $('count').textContent=songs.length?(words.length?`${rows.length} found`:`${rows.length} songs`):'';
-  $('list').innerHTML=rows.map(({s})=>{
-    let sub=firstLine(s);
-    if(words.length&&!words.every(w=>norm(s.title).includes(w))){
-      const line=(s.lyrics||'').split('\n').find(l=>words.some(w=>norm(l).includes(w)));if(line)sub=line.trim()}
-    return `<li><button class="row" data-id="${esc(s.id)}"><span class="num">${esc(s.num||'·')}</span><span><span class="rt">${hl(s.title,words)}${s.fav?' ★':''}</span><span class="rs">${hl(sub,words)}</span></span></button></li>`}).join('');
+  // other titles in the book's index that match
+  const extra=[];
+  if(ws.length&&prefs.tab!=='Favourites'){
+    const seen=new Set(rows.map(r=>r.s.id));
+    for(const it of alpha()){
+      const t=norm(it.title);if(!ws.every(w=>t.includes(w)||norm(it.page)===w))continue;
+      const s=findSong(it.title,it.page);
+      if(s){if(!seen.has(s.id)){seen.add(s.id);rows.push({s,alias:it.title})}}else extra.push(it);
+    }
+  }
+  $('count').textContent=(songs.length||pages.length)?(ws.length?`${rows.length} found${extra.length?`, and ${extra.length} more in the book's index that are not added yet`:''}`:`${rows.length} songs`):'';
+  $('list').innerHTML=rows.map(({s,alias})=>{
+    let sub=alias?'Also called: '+alias:firstLine(s);
+    if(!alias&&ws.length&&!ws.every(w=>norm(s.title).includes(w))){
+      const line=(s.lyrics||'').split('\n').find(l=>!isChord(l)&&ws.some(w=>norm(l).includes(w)));if(line)sub=line.trim()}
+    return row(s.num,hl(s.title,ws)+(s.fav?' ★':''),hl(sub,ws),`data-id="${esc(s.id)}"`)}).join('')
+   +extra.map(it=>row(it.page,hl(it.title,ws)+'<span class="pill">not added yet</span>',esc('In the book on page '+it.page),'data-miss="1"',true)).join('');
 }
 
-function open(id){
+// chords and key changes
+const NOTES=['C','C#','D','Eb','E','F','F#','G','Ab','A','Bb','B'];
+const IDX={C:0,'B#':0,'C#':1,Db:1,D:2,'D#':3,Eb:3,E:4,Fb:4,F:5,'E#':5,'F#':6,Gb:6,G:7,'G#':8,Ab:8,A:9,'A#':10,Bb:10,B:11,Cb:11};
+const tn=(n,k)=>{const i=IDX[n.replace('*','#')];return i==null?n:NOTES[(i+k+120)%12]};
+const trChord=(c,k)=>!k?c:c.replace(/^(\(?)([A-G][#b*]?)([^/\s]*?)(\/([A-G][#b*]?))?(\)?)$/,(m,o,r,q,sl,b,cl)=>o+tn(r,k)+q+(b?'/'+tn(b,k):'')+cl);
+function chordsOf(line,k){const inner=line.replace(/^(\s*)\[/,'$1 ').replace(/\]\s*$/,'');const out=[];
+  for(const m of inner.matchAll(/\S+/g))out.push({at:m.index,c:trChord(m[0],k)});return out}
+function keyName(s,k){const l=(s.lyrics||'').split('\n').find(isChord);const c=l&&chordsOf(l,k)[0];return c?c.c:''}
+
+function paintLyrics(){
+  const k=prefs.tr[cur.id]|0;
+  document.documentElement.style.setProperty('--fs',prefs.fs+'px');
+  $('chordsBtn').textContent='Chords: '+(prefs.chords?'on':'off');
+  const L=(cur.lyrics||'').split('\n');
+  $('keyBox').style.display=prefs.chords&&L.some(isChord)?'':'none';
+  const kn=keyName(cur,k);$('keyLbl').textContent=kn?(k?`Key ${kn} (${k>0?'+':''}${k})`:`Key ${kn}`):'Key';
+  let h='';
+  for(let i=0;i<L.length;i++){
+    const l=L[i];
+    if(!isChord(l)){h+=`<div class="ln">${esc(l)||' '}</div>`;continue}
+    if(!prefs.chords)continue;
+    const cs=chordsOf(l,k),nx=L[i+1];
+    if(nx!=null&&!isChord(nx)&&nx.trim()){
+      // each chord sits over the word it was written above, and lines wrap between words
+      const segs=[];const re=/\s*\S+/g;let m;
+      while((m=re.exec(nx))){const a=m.index,b=a+m[0].length;segs.push({a,b,t:m[0],c:[]})}
+      if(!segs.length)segs.push({a:0,b:0,t:' ',c:[]});
+      for(const x of cs){let g=segs.find(g=>x.at<g.b)||segs[segs.length-1];g.c.push(x.c)}
+      for(const g of segs){const lead=g.t.match(/^\s*/)[0].length;if(g.c.length&&lead){segs.splice(segs.indexOf(g),0,{t:g.t.slice(0,lead),c:[]});g.t=g.t.slice(lead)}}
+      for(const g of segs)if(g.c.length){const w=g.c.join(' ').length+1;if(g.t.length<w)g.t=g.t.padEnd(w,' ')}
+      h+=`<div class="ln cl">${segs.map(g=>`<span class="seg"><b>${esc(g.c.join(' '))}</b>${esc(g.t)}</span>`).join('')}</div>`;i++;
+    }else h+=`<div class="ln chl">${esc(cs.map(x=>x.c).join('   '))}</div>`;
+  }
+  $('sLyr').innerHTML=h;
+}
+
+function open(id,back){
   cur=songs.find(s=>s.id===id);if(!cur)return;
+  from=back||'listView';
   $('sTitle').textContent=(cur.num?cur.num+'. ':'')+cur.title;
   $('sMeta').textContent=[cur.cat,cur.ref].filter(Boolean).join(' · ');
   paintLyrics();$('favBtn').textContent=cur.fav?'★ Favourite':'☆ Favourite';
   show('songView');
 }
-function paintLyrics(){
-  document.documentElement.style.setProperty('--fs',prefs.fs+'px');
-  $('chordsBtn').textContent='Chords: '+(prefs.chords?'on':'off');
-  $('sLyr').innerHTML=(cur.lyrics||'').split('\n').map(l=>/^\s*\[[^\]]*\]\s*$/.test(l)?(prefs.chords?`<span class="ch">${esc(l.replace(/[\[\]]/g,''))}</span>`:null):esc(l)).filter(x=>x!==null).join('\n');
+
+// the book's front pages
+function ixRow(it){const s=findSong(it.title.replace(/\s*\([A-Z][A-Za-z&\s\/-]*\)\s*$/,''),it.page);
+  return row(it.page,(s?`<span class="in">${esc(it.title)}</span>`:esc(it.title))+(it.ref?`<span class="ref">${esc(it.ref)}</span>`:''),s?'':'Not added yet',s?`data-id="${esc(s.id)}"`:'data-miss="1"',!s)}
+function openPage(id){
+  const p=pages.find(x=>x.id===id);if(!p)return;curPage=p;
+  let h='';
+  if(p.kind==='cover'){const [a,b,c]=String(p.body||'').split('\n');h=`<div class="cover"><b>${esc(a)}</b><span>${esc(b)}</span><i>${esc(c)}</i></div>`}
+  else if(p.kind==='alpha')h=`<h2>${esc(p.title)}</h2><p class="hint">Titles in colour are in the app: tap one to open it. The number is the page in the book.</p><ul>${(p.items||[]).map(ixRow).join('')}</ul>`;
+  else if(p.kind==='analytic')h=`<h2>${esc(p.title)}</h2><div class="ix"><ul>`+(p.items||[]).map(it=>
+      it.h?`</ul><h3>${esc(it.h)}</h3><ul>`:it.h2?`</ul><h4>${esc(it.h2)}</h4><ul>`:it.note?`</ul><p class="note">${esc(it.note)}</p><ul>`:ixRow(it)).join('')+'</ul></div>';
+  else if(p.kind==='chart')h=`<h2>${esc(p.title)}</h2><p class="hint">Tip: in any song, the ♭ and ♯ buttons beside Key do this for you.</p><div class="scroll"><table class="tc">`+
+      NOTES.map((_,r)=>`<tr${r?'':' class="hi"'}>${NOTES.map((__,c)=>`<td>${esc(NOTES[(r+c)%12])}</td>`).join('')}</tr>`).join('')+`</table></div><div class="txt">${esc(p.body)}</div>`;
+  else if(p.kind==='images')h=`<h2>${esc(p.title)}</h2><div class="imgs">${(p.images||[]).filter(u=>/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(u)).map((u,i)=>`<img alt="${esc(p.title)}, page ${i+1}" src="${u}">`).join('')}</div>`;
+  else h=`<h2>${esc(p.title)}</h2><div class="txt">${esc(p.body)}</div>`;
+  $('pBody').innerHTML=h;show('pageView');
 }
+const sizeTxt=d=>{prefs.fs=Math.min(40,Math.max(14,prefs.fs+d));save(PREF,prefs);document.documentElement.style.setProperty('--fs',prefs.fs+'px')};
+$('pBody').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)open(b.dataset.id,'pageView');else if(e.target.closest('[data-miss]'))toast('This song is not in the app yet')});
+$('pBack').onclick=()=>{show('listView');render()};
+$('pSmaller').onclick=()=>sizeTxt(-2);$('pBigger').onclick=()=>sizeTxt(2);
 
 function edit(s){
   editing=s||null;
   $('fNum').value=s?.num||'';$('fTitle').value=s?.title||'';$('fCat').value=s?.cat||'';$('fRef').value=s?.ref||'';$('fLyr').value=s?.lyrics||'';
   $('delBtn').style.display=s?'':'none';tabs();show('editView');$('fTitle').focus();
 }
-
+const newId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 $('form').addEventListener('submit',e=>{e.preventDefault();
   const d={num:$('fNum').value.trim(),title:$('fTitle').value.trim(),cat:$('fCat').value.trim(),ref:$('fRef').value.trim(),lyrics:$('fLyr').value.replace(/\s+$/,'')};
   if(!d.title)return;
-  if(editing)Object.assign(editing,d);else{editing={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),fav:false,...d};songs.push(editing)}
-  save(KEY,songs);toast('Saved');render();open(editing.id);
+  if(editing)Object.assign(editing,d);else{editing={id:newId(),fav:false,...d};songs.push(editing)}
+  songs.sort(byNum);save(KEY,songs);toast('Saved');render();open(editing.id);
 });
-$('cancel').onclick=()=>cur&&editing?open(cur.id):show('listView');
-$('delBtn').onclick=()=>{if(!editing)return;
-  if($('delBtn').dataset.sure!=='1'){$('delBtn').dataset.sure='1';$('delBtn').textContent='Tap again to delete';setTimeout(()=>{$('delBtn').dataset.sure='';$('delBtn').textContent='Delete'},3000);return}
-  songs=songs.filter(s=>s!==editing);save(KEY,songs);editing=cur=null;$('delBtn').dataset.sure='';$('delBtn').textContent='Delete';toast('Deleted');render();show('listView')};
+$('cancel').onclick=()=>cur&&editing?open(cur.id,from):show('listView');
+$('delBtn').onclick=()=>{if(!editing)return;const b=$('delBtn');
+  if(b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='Tap again to delete';setTimeout(()=>{b.dataset.sure='';b.textContent='Delete'},3000);return}
+  songs=songs.filter(s=>s!==editing);save(KEY,songs);editing=cur=null;b.dataset.sure='';b.textContent='Delete';toast('Deleted');render();show('listView')};
 
-$('list').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)open(b.dataset.id)});
+$('list').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)return open(b.dataset.id);const p=e.target.closest('[data-p]');if(p)return openPage(p.dataset.p);if(e.target.closest('[data-miss]'))toast('This song is not in the app yet')});
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;prefs.tab=b.dataset.c;save(PREF,prefs);render()});
 $('q').addEventListener('input',render);
 $('clearQ').onclick=()=>{$('q').value='';render();$('q').focus()};
-$('back').onclick=()=>{show('listView');render()};
-$('smaller').onclick=()=>{prefs.fs=Math.max(14,prefs.fs-2);save(PREF,prefs);paintLyrics()};
-$('bigger').onclick=()=>{prefs.fs=Math.min(40,prefs.fs+2);save(PREF,prefs);paintLyrics()};
+$('back').onclick=()=>{if(from==='pageView'&&curPage)return show('pageView');show('listView');render()};
+$('smaller').onclick=()=>{sizeTxt(-2);paintLyrics()};$('bigger').onclick=()=>{sizeTxt(2);paintLyrics()};
 $('chordsBtn').onclick=()=>{prefs.chords=!prefs.chords;save(PREF,prefs);paintLyrics()};
+const shift=d=>{let k=(((prefs.tr[cur.id]|0)+d+17)%12+12)%12-5;if(k)prefs.tr[cur.id]=k;else delete prefs.tr[cur.id];save(PREF,prefs);paintLyrics()};
+$('up').onclick=()=>shift(1);$('down').onclick=()=>shift(-1);
 $('favBtn').onclick=()=>{cur.fav=!cur.fav;save(KEY,songs);$('favBtn').textContent=cur.fav?'★ Favourite':'☆ Favourite'};
 $('editBtn').onclick=()=>edit(cur);
 $('addBtn').onclick=()=>{cur=null;edit(null)};
 
 // menu, import, export
 const menu=$('menu'),io=$('io');
-$('menuBtn').onclick=()=>{$('stats').textContent=`${songs.length} songs on this phone, ${songs.filter(s=>s.fav).length} favourites.`;menu.showModal()};
+$('menuBtn').onclick=()=>{$('stats').textContent=`${songs.length} songs on this phone, ${songs.filter(s=>s.fav).length} favourites.`+(pages.length?` ${pages.length} book pages.`:'');menu.showModal()};
 $('closeMenu').onclick=()=>menu.close();$('ioClose').onclick=()=>io.close();
-let mode='';
+let mode='',fileText='';
 $('expBtn').onclick=()=>{menu.close();mode='exp';
-  $('ioTitle').textContent='Export songs';$('ioHint').textContent='Copy this text, or save it as a file, to back up or to put these songs on another phone.';
-  $('ioText').value=JSON.stringify({songbook:1,songs:songs.map(({id,fav,...s})=>s)},null,1);
+  $('ioTitle').textContent='Export my songs';$('ioHint').textContent='Copy this text to back up your songs, or to put them on another phone. The book pages are not included.';
+  $('ioText').value=JSON.stringify({songbook:1,book,songs:songs.map(({id,fav,...s})=>s)},null,1);
   $('ioFile').style.display='none';$('ioGo').textContent='Copy';$('ioDl').style.display=self===top?'':'none';io.showModal()};
-$('impBtn').onclick=()=>{menu.close();mode='imp';
-  $('ioTitle').textContent='Import songs';$('ioHint').textContent='Paste exported text here, or pick the file. Songs with the same number and title are updated, the rest are added.';
-  $('ioText').value='';$('ioFile').value='';$('ioFile').style.display='';$('ioGo').textContent='Import';$('ioDl').style.display='none';io.showModal()};
-$('ioFile').onchange=async()=>{const f=$('ioFile').files[0];if(f)$('ioText').value=await f.text()};
+$('impBtn').onclick=()=>{menu.close();mode='imp';fileText='';
+  $('ioTitle').textContent='Import songs';$('ioHint').textContent='Pick the songbook file you were sent (it ends in .json), or paste exported text below. Songs with the same number and title are updated, and the rest are added.';
+  $('ioText').value='';$('ioText').placeholder='';$('ioFile').value='';$('ioFile').style.display='';$('ioGo').textContent='Import';$('ioDl').style.display='none';io.showModal()};
+$('ioFile').onchange=async()=>{const f=$('ioFile').files[0];if(!f)return;fileText=await f.text();$('ioText').value='';$('ioText').placeholder=f.name+' is ready. Tap Import.'};
 $('ioDl').onclick=()=>{try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('ioText').value],{type:'application/json'}));a.download='songbook.json';a.click()}catch{toast('Use Copy instead')}};
 $('ioGo').onclick=async()=>{
   if(mode==='exp'){try{await navigator.clipboard.writeText($('ioText').value);toast('Copied')}catch{$('ioText').select();toast('Select all and copy')}return}
-  let data;try{data=JSON.parse($('ioText').value)}catch{toast('That text is not a song list');return}
+  let data;try{data=JSON.parse($('ioText').value.trim()||fileText)}catch{toast('That is not a song list');return}
   const arr=Array.isArray(data)?data:data.songs;if(!Array.isArray(arr)){toast('No songs found in it');return}
   let add=0,upd=0;
   for(const r of arr){if(!r||!r.title)continue;
     const d={num:String(r.num??''),title:String(r.title),cat:String(r.cat??''),ref:String(r.ref??''),lyrics:String(r.lyrics??'')};
     const ex=songs.find(s=>s.num===d.num&&norm(s.title)===norm(d.title));
-    if(ex){Object.assign(ex,d);upd++}else{songs.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),fav:false,...d});add++}}
-  songs.sort(byNum);save(KEY,songs);io.close();render();toast(`${add} added, ${upd} updated`)};
+    if(ex){Object.assign(ex,d);upd++}else{songs.push({id:newId(),fav:false,...d});add++}}
+  songs.sort(byNum);save(KEY,songs);
+  const gotPages=Array.isArray(data.pages)&&data.pages.length>0;
+  if(gotPages){pages=data.pages.filter(p=>p&&p.id&&p.title).map(p=>({id:String(p.id),title:String(p.title),kind:String(p.kind||'text'),body:p.body==null?'':String(p.body),items:Array.isArray(p.items)?p.items:[],images:Array.isArray(p.images)?p.images.map(String):[]}));save(PAGES,pages)}
+  if(data.book){book=String(data.book);save(BOOK,book)}
+  io.close();fileText='';render();toast(`${add} songs added, ${upd} updated`+(gotPages?', book pages loaded':''))};
 
-addEventListener('popstate',()=>{show('listView');render()});
-songs.sort(byNum);render();
-
-// offline + install when hosted on its own site
-if('serviceWorker' in navigator&&location.protocol==='https:'){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch{}}
+render();
+if('serviceWorker' in navigator&&location.protocol==='https:'&&self===top){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch{}}
 }
 </script>
 </body>
