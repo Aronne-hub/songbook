@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Songbook</title>
+<meta name="claude:search" content="A phone songbook app for a parish community. You search songs by number, title, first line or any word in the lyrics, open a song in large readable text, mark favourites, and add or edit songs yourself. Red, purple and white, like an icon-painted hymnal cover.">
+<meta name="theme-color" content="#8c1d24">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121018);--ink:light-dark(#17141c,#f2eef6);--soft:light-dark(#5d5866,#b7b0c2);
+--red:light-dark(#8c1d24,#c8444c);--pur:light-dark(#33208a,#8f7cf0);--line:light-dark(#e6e1ea,#2b2735);--card:light-dark(#f7f4f9,#1b1823)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--pur);outline-offset:2px}
+header{background:var(--red);color:#fff;padding:14px 16px 16px;position:sticky;top:0;z-index:5}
+.top{display:flex;align-items:center;gap:10px;max-width:760px;margin:auto}
+h1{font:700 26px/1.05 "Cinzel",serif;margin:0;flex:1}
+h1 small{display:block;font:600 13px/1.3 "Source Sans 3",sans-serif;opacity:.85;margin-top:4px}
+.ib{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:12px;min-width:44px;height:44px;padding:0 12px;font-weight:600}
+.search{max-width:760px;margin:12px auto 0;position:relative}
+.search input{width:100%;height:50px;border-radius:14px;border:0;padding:0 44px 0 16px;font-size:17px;background:#fff;color:#17141c}
+.search button{position:absolute;right:4px;top:3px;border:0;background:none;width:44px;height:44px;color:#5d5866;font-size:22px}
+main{max-width:760px;margin:auto;padding:12px 16px 90px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 12px}
+.tabs button{border:1px solid var(--line);background:var(--bg);border-radius:999px;min-height:40px;padding:0 14px;font-size:15px}
+.tabs button[aria-pressed=true]{background:var(--pur);border-color:var(--pur);color:#fff}
+.count{color:var(--soft);font-size:14px;margin:0 0 6px}
+ul{list-style:none;margin:0;padding:0}
+li button.row{display:flex;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 2px;align-items:flex-start}
+.num{flex:none;width:44px;height:44px;border-radius:50%;background:var(--card);color:var(--red);display:grid;place-items:center;font-weight:700;font-size:15px}
+.rt{font-weight:700;display:block}
+.rs{color:var(--soft);font-size:15px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+mark{background:light-dark(#efe7ff,#3a2d6e);color:inherit;border-radius:3px}
+.empty{background:var(--card);border-radius:18px;padding:22px;margin-top:8px}
+.empty h2{font:700 24px/1.1 "Cinzel",serif;color:var(--red);margin:0 0 8px}
+.fab{position:fixed;right:18px;bottom:18px;background:var(--pur);color:#fff;border:0;border-radius:18px;height:56px;padding:0 22px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:4}
+.view{display:none}.view.on{display:block}
+.song h2{font:700 28px/1.1 "Cinzel",serif;color:var(--red);margin:6px 0 4px}
+.meta{color:var(--soft);font-size:15px;margin:0 0 14px}
+.lyr{white-space:pre-wrap;font-size:var(--fs,20px);line-height:1.6}
+.lyr .ch{color:var(--pur);font-weight:700}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px}
+.bar button,.btn{border:1px solid var(--line);background:var(--card);border-radius:12px;min-height:44px;padding:0 14px;font-weight:600}
+.btn.main{background:var(--red);border-color:var(--red);color:#fff}
+.btn.del{color:var(--red)}
+label{display:block;font-weight:600;margin:14px 0 4px}
+.form input,.form textarea,.form select{width:100%;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;font-size:16px}
+.form textarea{min-height:300px;line-height:1.5}
+.hint{color:var(--soft);font-size:14px;margin:4px 0 0}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#17141c;color:#fff;padding:10px 16px;border-radius:12px;font-size:15px;display:none;z-index:9}
+dialog{border:0;border-radius:18px;padding:20px;max-width:520px;width:calc(100% - 32px);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+@media(prefers-reduced-motion:no-preference){li button.row{transition:background .15s}li button.row:active{background:var(--card)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>He Rose from Death<small>Songbook · search every song</small></h1>
+    <button class="ib" id="menuBtn" aria-label="Menu">⋯</button>
+  </div>
+  <div class="search" id="searchWrap">
+    <input id="q" type="search" placeholder="Search number, title or any words" autocomplete="off" aria-label="Search songs">
+    <button id="clearQ" aria-label="Clear search">×</button>
+  </div>
+</header>
+
+<main>
+  <section class="view on" id="listView">
+    <div class="tabs" id="tabs"></div>
+    <p class="count" id="count"></p>
+    <ul id="list"></ul>
+    <div class="empty" id="empty" hidden>
+      <h2>No songs yet</h2>
+      <p>This songbook fills up as songs are added. Tap <b>Add song</b> to type one in, or paste a song list someone shared with you from the menu (⋯ then Import).</p>
+      <p class="hint">Search looks through numbers, titles, first lines and every word of the lyrics, and it ignores accents and punctuation.</p>
+    </div>
+  </section>
+
+  <section class="view song" id="songView">
+    <div class="bar">
+      <button id="back">← Songs</button>
+      <button id="smaller" aria-label="Smaller text">A−</button>
+      <button id="bigger" aria-label="Bigger text">A+</button>
+      <button id="chordsBtn">Chords: on</button>
+      <button id="favBtn">☆ Favourite</button>
+      <button id="editBtn">Edit</button>
+    </div>
+    <h2 id="sTitle"></h2>
+    <p class="meta" id="sMeta"></p>
+    <div class="lyr" id="sLyr"></div>
+  </section>
+
+  <section class="view form" id="editView">
+    <h2 style="font:700 26px/1.1 'Cinzel',serif;color:var(--red);margin:6px 0">Song</h2>
+    <form id="form">
+      <div class="grid2">
+        <div><label for="fNum">Number</label><input id="fNum" inputmode="numeric" placeholder="e.g. 12"></div>
+        <div><label for="fTitle">Title</label><input id="fTitle" required></div>
+      </div>
+      <label for="fCat">Section</label>
+      <input id="fCat" list="cats" placeholder="e.g. Psalms, Advent, Easter">
+      <datalist id="cats"></datalist>
+      <label for="fRef">Source or note</label>
+      <input id="fRef" placeholder="e.g. Psalm 23, or page 45">
+      <label for="fLyr">Words</label>
+      <textarea id="fLyr" placeholder="Type or paste the words here.&#10;&#10;Put chords in square brackets on their own lines, like:&#10;[Am        Dm]"></textarea>
+      <p class="hint">Lines that hold only chords in square brackets, such as [Am  Dm  E], show in purple and can be hidden.</p>
+      <div class="bar">
+        <button type="submit" class="btn main">Save song</button>
+        <button type="button" class="btn" id="cancel">Cancel</button>
+        <button type="button" class="btn del" id="delBtn">Delete</button>
+      </div>
+    </form>
+  </section>
+</main>
+
+<button class="fab" id="addBtn">+ Add song</button>
+<div class="toast" id="toast" role="status"></div>
+
+<dialog id="menu">
+  <h2 style="margin:0 0 6px">Songbook</h2>
+  <p class="hint" id="stats"></p>
+  <div class="bar" style="flex-direction:column;align-items:stretch">
+    <button class="btn" id="expBtn">Export all songs (to share or back up)</button>
+    <button class="btn" id="impBtn">Import songs</button>
+    <button class="btn" id="closeMenu">Close</button>
+  </div>
+  <p class="hint">Songs are kept on this phone. Export now and then so a lost or reset phone does not lose them.</p>
+</dialog>
+
+<dialog id="io">
+  <h2 style="margin:0 0 6px" id="ioTitle"></h2>
+  <p class="hint" id="ioHint"></p>
+  <textarea id="ioText" style="width:100%;min-height:200px;border:1px solid var(--line);border-radius:12px;padding:10px;font-size:14px;background:var(--card)"></textarea>
+  <input type="file" id="ioFile" accept=".json,application/json,text/plain" style="margin:8px 0">
+  <div class="bar">
+    <button class="btn main" id="ioGo"></button>
+    <button class="btn" id="ioDl">Save as file</button>
+    <button class="btn" id="ioClose">Close</button>
+  </div>
+</dialog>
+
+<script>
+{
+const KEY='songbook.v1', PREF='songbook.prefs';
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9ñ\s]/g,' ').replace(/\s+/g,' ').trim();
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{toast('Could not save on this phone')}};
+
+let songs=load(KEY,[]);
+let prefs=Object.assign({fs:20,chords:true,tab:'All'},load(PREF,{}));
+let cur=null, editing=null;
+
+function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display='none',2200)}
+const byNum=(a,b)=>(parseFloat(a.num)||1e9)-(parseFloat(b.num)||1e9)||a.title.localeCompare(b.title);
+const firstLine=s=>(s.lyrics||'').split('\n').map(l=>l.trim()).find(l=>l&&!/^\[[^\]]*\]$/.test(l))||'';
+
+function show(v){for(const s of document.querySelectorAll('.view'))s.classList.toggle('on',s.id===v);
+  $('addBtn').style.display=v==='listView'?'':'none';$('searchWrap').style.display=v==='listView'?'':'none';scrollTo(0,0)}
+
+function tabs(){
+  const cats=[...new Set(songs.map(s=>s.cat).filter(Boolean))].sort();
+  const all=['All','Favourites',...cats];
+  if(!all.includes(prefs.tab))prefs.tab='All';
+  $('tabs').innerHTML=songs.length?all.map(c=>`<button aria-pressed="${c===prefs.tab}" data-c="${esc(c)}">${esc(c)}</button>`).join(''):'';
+  $('cats').innerHTML=cats.map(c=>`<option value="${esc(c)}">`).join('');
+}
+
+function hl(text,words){let h=esc(text);for(const w of words){if(w.length<2)continue;
+  h=h.replace(new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>')}return h}
+
+function render(){
+  tabs();
+  const q=norm($('q').value), words=q?q.split(' '):[];
+  let list=songs.filter(s=>prefs.tab==='All'||(prefs.tab==='Favourites'?s.fav:s.cat===prefs.tab));
+  let rows=list.map(s=>{
+    if(!words.length)return{s,score:0};
+    const num=norm(s.num),title=norm(s.title),body=norm(s.lyrics+' '+s.ref+' '+s.cat);
+    if(!words.every(w=>num===w||title.includes(w)||body.includes(w)))return null;
+    let score=0;if(num===q)score-=100;if(title.startsWith(q))score-=50;if(title.includes(q))score-=20;
+    return{s,score};
+  }).filter(Boolean);
+  rows.sort((a,b)=>a.score-b.score||byNum(a.s,b.s));
+  $('empty').hidden=songs.length>0;
+  $('count').textContent=songs.length?(words.length?`${rows.length} found`:`${rows.length} songs`):'';
+  $('list').innerHTML=rows.map(({s})=>{
+    let sub=firstLine(s);
+    if(words.length&&!words.every(w=>norm(s.title).includes(w))){
+      const line=(s.lyrics||'').split('\n').find(l=>words.some(w=>norm(l).includes(w)));if(line)sub=line.trim()}
+    return `<li><button class="row" data-id="${esc(s.id)}"><span class="num">${esc(s.num||'·')}</span><span><span class="rt">${hl(s.title,words)}${s.fav?' ★':''}</span><span class="rs">${hl(sub,words)}</span></span></button></li>`}).join('');
+}
+
+function open(id){
+  cur=songs.find(s=>s.id===id);if(!cur)return;
+  $('sTitle').textContent=(cur.num?cur.num+'. ':'')+cur.title;
+  $('sMeta').textContent=[cur.cat,cur.ref].filter(Boolean).join(' · ');
+  paintLyrics();$('favBtn').textContent=cur.fav?'★ Favourite':'☆ Favourite';
+  show('songView');
+}
+function paintLyrics(){
+  document.documentElement.style.setProperty('--fs',prefs.fs+'px');
+  $('chordsBtn').textContent='Chords: '+(prefs.chords?'on':'off');
+  $('sLyr').innerHTML=(cur.lyrics||'').split('\n').map(l=>/^\s*\[[^\]]*\]\s*$/.test(l)?(prefs.chords?`<span class="ch">${esc(l.replace(/[\[\]]/g,''))}</span>`:null):esc(l)).filter(x=>x!==null).join('\n');
+}
+
+function edit(s){
+  editing=s||null;
+  $('fNum').value=s?.num||'';$('fTitle').value=s?.title||'';$('fCat').value=s?.cat||'';$('fRef').value=s?.ref||'';$('fLyr').value=s?.lyrics||'';
+  $('delBtn').style.display=s?'':'none';tabs();show('editView');$('fTitle').focus();
+}
+
+$('form').addEventListener('submit',e=>{e.preventDefault();
+  const d={num:$('fNum').value.trim(),title:$('fTitle').value.trim(),cat:$('fCat').value.trim(),ref:$('fRef').value.trim(),lyrics:$('fLyr').value.replace(/\s+$/,'')};
+  if(!d.title)return;
+  if(editing)Object.assign(editing,d);else{editing={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),fav:false,...d};songs.push(editing)}
+  save(KEY,songs);toast('Saved');render();open(editing.id);
+});
+$('cancel').onclick=()=>cur&&editing?open(cur.id):show('listView');
+$('delBtn').onclick=()=>{if(!editing)return;
+  if($('delBtn').dataset.sure!=='1'){$('delBtn').dataset.sure='1';$('delBtn').textContent='Tap again to delete';setTimeout(()=>{$('delBtn').dataset.sure='';$('delBtn').textContent='Delete'},3000);return}
+  songs=songs.filter(s=>s!==editing);save(KEY,songs);editing=cur=null;$('delBtn').dataset.sure='';$('delBtn').textContent='Delete';toast('Deleted');render();show('listView')};
+
+$('list').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)open(b.dataset.id)});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;prefs.tab=b.dataset.c;save(PREF,prefs);render()});
+$('q').addEventListener('input',render);
+$('clearQ').onclick=()=>{$('q').value='';render();$('q').focus()};
+$('back').onclick=()=>{show('listView');render()};
+$('smaller').onclick=()=>{prefs.fs=Math.max(14,prefs.fs-2);save(PREF,prefs);paintLyrics()};
+$('bigger').onclick=()=>{prefs.fs=Math.min(40,prefs.fs+2);save(PREF,prefs);paintLyrics()};
+$('chordsBtn').onclick=()=>{prefs.chords=!prefs.chords;save(PREF,prefs);paintLyrics()};
+$('favBtn').onclick=()=>{cur.fav=!cur.fav;save(KEY,songs);$('favBtn').textContent=cur.fav?'★ Favourite':'☆ Favourite'};
+$('editBtn').onclick=()=>edit(cur);
+$('addBtn').onclick=()=>{cur=null;edit(null)};
+
+// menu, import, export
+const menu=$('menu'),io=$('io');
+$('menuBtn').onclick=()=>{$('stats').textContent=`${songs.length} songs on this phone, ${songs.filter(s=>s.fav).length} favourites.`;menu.showModal()};
+$('closeMenu').onclick=()=>menu.close();$('ioClose').onclick=()=>io.close();
+let mode='';
+$('expBtn').onclick=()=>{menu.close();mode='exp';
+  $('ioTitle').textContent='Export songs';$('ioHint').textContent='Copy this text, or save it as a file, to back up or to put these songs on another phone.';
+  $('ioText').value=JSON.stringify({songbook:1,songs:songs.map(({id,fav,...s})=>s)},null,1);
+  $('ioFile').style.display='none';$('ioGo').textContent='Copy';$('ioDl').style.display=self===top?'':'none';io.showModal()};
+$('impBtn').onclick=()=>{menu.close();mode='imp';
+  $('ioTitle').textContent='Import songs';$('ioHint').textContent='Paste exported text here, or pick the file. Songs with the same number and title are updated, the rest are added.';
+  $('ioText').value='';$('ioFile').value='';$('ioFile').style.display='';$('ioGo').textContent='Import';$('ioDl').style.display='none';io.showModal()};
+$('ioFile').onchange=async()=>{const f=$('ioFile').files[0];if(f)$('ioText').value=await f.text()};
+$('ioDl').onclick=()=>{try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('ioText').value],{type:'application/json'}));a.download='songbook.json';a.click()}catch{toast('Use Copy instead')}};
+$('ioGo').onclick=async()=>{
+  if(mode==='exp'){try{await navigator.clipboard.writeText($('ioText').value);toast('Copied')}catch{$('ioText').select();toast('Select all and copy')}return}
+  let data;try{data=JSON.parse($('ioText').value)}catch{toast('That text is not a song list');return}
+  const arr=Array.isArray(data)?data:data.songs;if(!Array.isArray(arr)){toast('No songs found in it');return}
+  let add=0,upd=0;
+  for(const r of arr){if(!r||!r.title)continue;
+    const d={num:String(r.num??''),title:String(r.title),cat:String(r.cat??''),ref:String(r.ref??''),lyrics:String(r.lyrics??'')};
+    const ex=songs.find(s=>s.num===d.num&&norm(s.title)===norm(d.title));
+    if(ex){Object.assign(ex,d);upd++}else{songs.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),fav:false,...d});add++}}
+  songs.sort(byNum);save(KEY,songs);io.close();render();toast(`${add} added, ${upd} updated`)};
+
+addEventListener('popstate',()=>{show('listView');render()});
+songs.sort(byNum);render();
+
+// offline + install when hosted on its own site
+if('serviceWorker' in navigator&&location.protocol==='https:'){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch{}}
+}
+</script>
+</body>
+</html>
