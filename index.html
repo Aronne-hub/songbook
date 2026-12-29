@@ -208,6 +208,8 @@ function show(v){for(const s of document.querySelectorAll('.view'))s.classList.t
 const wset=s=>new Set(norm(s).split(' ').filter(w=>w.length>2));
 function findSong(title,page){
   const c=songs.filter(s=>String(s.num).toLowerCase()===String(page).toLowerCase());
+  if(!c.length){const w=[...wset(title)].filter(x=>x.length>2);if(!w.length)return;
+    return songs.find(s=>{const t=wset(s.title);return w.every(x=>t.has(x))})}
   if(c.length<2)return c[0];
   const w=wset(title);let best=c[0],sc=-1;
   for(const s of c){let n=0;for(const x of wset(s.title))if(w.has(x))n++;if(n>sc){sc=n;best=s}}
