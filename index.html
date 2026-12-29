@@ -104,7 +104,7 @@ table.tc{border-collapse:collapse;font-size:14px;margin:6px 0 16px}
     <ul id="list"></ul>
     <div class="empty" id="empty" hidden>
       <h2>No songs yet</h2>
-      <p>To load the songbook, tap the menu (⋯), then <b>Import songs</b>, and pick the songbook file you were sent. You can also tap <b>Add song</b> to type one in yourself.</p>
+      <p>The songbook loads by itself when the phone is online. You can also tap the menu (⋯), then <b>Import songs</b>, to load a songbook file, or tap <b>Add song</b> to type one in yourself.</p>
       <p class="hint">Search looks through numbers, titles, first lines and every word of the lyrics, and it ignores accents and punctuation.</p>
     </div>
   </section>
@@ -384,12 +384,40 @@ $('ioGo').onclick=async()=>{
     const ex=songs.find(s=>s.num===d.num&&norm(s.title)===norm(d.title));
     if(ex){Object.assign(ex,d);upd++}else{songs.push({id:newId(),fav:false,...d});add++}}
   songs.sort(byNum);save(KEY,songs);
+  const gotPages=setBook(data);
+  io.close();fileText='';render();toast(`${add} songs added, ${upd} updated`+(gotPages?', book pages loaded':''))};
+
+function setBook(data){
   const gotPages=Array.isArray(data.pages)&&data.pages.length>0;
   if(gotPages){pages=data.pages.filter(p=>p&&p.id&&p.title).map(p=>({id:String(p.id),title:String(p.title),kind:String(p.kind||'text'),body:p.body==null?'':String(p.body),items:Array.isArray(p.items)?p.items:[],images:Array.isArray(p.images)?p.images.map(String):[]}));save(PAGES,pages)}
   if(data.book){book=String(data.book);save(BOOK,book)}
-  io.close();fileText='';render();toast(`${add} songs added, ${upd} updated`+(gotPages?', book pages loaded':''))};
+  return gotPages}
+
+// automatic updates: the book's songs come from songbook.json on the website.
+// The book's own songs are replaced; songs you typed in yourself, favourites and keys are kept.
+const VER='songbook.version';
+async function autoUpdate(){
+  if(!/^https?:$/.test(location.protocol))return;
+  let data;try{const r=await fetch('songbook.json',{cache:'no-store'});if(!r.ok)return;data=await r.json()}catch{return}
+  if(!data||!Array.isArray(data.songs)||!data.version||data.version===load(VER,''))return;
+  const tag=String(data.book||'')+', page';
+  const isBook=s=>s.book||(tag.length>6&&String(s.ref||'').startsWith(tag));
+  const old=songs.filter(isBook), mine=songs.filter(s=>!isBook(s));
+  const before=old.length;let next=[];
+  for(const r of data.songs){if(!r||!r.title)continue;
+    const d={num:String(r.num??''),title:String(r.title),cat:String(r.cat??''),ref:String(r.ref??''),lyrics:String(r.lyrics??'')};
+    const i=old.findIndex(s=>norm(s.title)===norm(d.title));const ex=i>=0?old.splice(i,1)[0]:null;
+    next.push({id:ex?ex.id:newId(),fav:ex?!!ex.fav:false,book:true,...d})}
+  const curId=cur&&cur.id;
+  songs=[...next,...mine].sort(byNum);
+  if(!save(KEY,songs))return;
+  setBook(data);save(VER,data.version);
+  if(curId)cur=songs.find(s=>s.id===curId)||null;
+  render();
+  const n=next.length-before;toast(before?(n>0?`Songbook updated: ${n} new songs`:'Songbook updated'):`Songbook loaded: ${next.length} songs`)}
 
 render();
+autoUpdate();
 if('serviceWorker' in navigator&&location.protocol==='https:'&&self===top){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch{}}
 }
 </script>
