@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231033434",
+"version": "20261231033750",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2314,6 +2314,14 @@
 "ref": "Pagdayaw no. 284",
 "book": true,
 "lyrics": "Key: C · Capo: No capo\nIntro: CM7 - C/E - G/F - Em - C/F - C/E - C/D - Gsus - G\n      (F - E - D - C - B - A - G) Bass\n\nVerse:\n[    C                       Am]\nAng puso ko ay dinudulog sa Iyo\n[  F                    G]\nNagpapakumbaba, nagsusumamo\n[       F     G    Em         Am]\nPagindapatin Mo Ikaw ay mamasdan\n[      Dm           F          G]\nMakaniig Ka at sa Iyo ay pumisan\n\n(Ulitin Talata)\n\nChorus:\n[        C]\nLoobin Mong ang buhay ko’y\n[           Em          Am]\nMaging banal Mong tahanan\n[          Dm         Dm/C           Bb G]\nLuklukan ng Iyong wagas na pagsinta\n[        C]\nDaluyan ng walang hanggang\n[       Em          Am]\nMga papuri’t pagsamba\n[        Dm]\nMaghari ka O Diyos\n[  G             C]\nNgayon at kailanman"
+},
+{
+"num": "285",
+"title": "Dakilang Katapatan",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 285",
+"book": true,
+"lyrics": "Key: C · Capo: No capo\n\nVerse:\n[C             C/B         Am               C]\nSadyang kay buti ng ating Panginoon\n[               F              G                    Em-Am]\nMagtatapat sa habang panahon\n[          F             E7]\nMaging sa kabila ng\n[          Am            D7]\nAting pagkukulang\n[       F                     Dm7          G]\nBiyaya Niya’y patuloy na laan\n\n[            C    C/B                 Am             C]\nKatulad ng pagsinag ng gintong araw\n[          F                          G                   Em-Am]\nPatuloy Siyang nagbibigay tanglaw\n[          F        E7                      Am-D]\nKaya sa puso ko’t damdamin\n[              Dm                                   G]\n    Katapatan Niya’y aking pupurihin\n\nChorus:\n[                C    CM7]\nDakila Ka, O Diyos\n[           F                            Dm7]\nTapat Ka ngang tunay\n[                   F                    G                 C]\nMagmula pa sa ugat ng aming lahi\n[                F                          G]\nMundo’y magunaw man,\n[                   Em               Am]\nMaasahan kang lagi\n[          Dm                            G]\nMaging hanggang wakas\n[                         C]\nNitong buhay\n   (G - Ab) -> Koro 2\n\nKoro 2 (in Db):\n[         Db               DbM7]\nKaya, O Diyos,\n[                           Bbm]\nKita’y laging pupurihin\n[               Gb                         Ab         Fm-Bbm]\nSa buong mundo’y aking aawitin\n[               Gb              F            Bbm-Eb]\nDakila ang Iyong katapatan\n[         Ebm-F#                                 Ab]\nPag-ibig    Mo’y walang hanggan\n\nChorus (in Db):\n[              Db]\nDakila Ka, O Diyos\n[      Gb                       Ebm7]\nTapat Ka ngang tunay\n[     Gb                     Ab                    Db]\nMagmula pa sa ugat ng aming lahi\n[     Gb                          Ab]\nMundo’y magunaw man,\n[     Fm                     Bbm]\nMaasahan kang lagi\n[     Gb                               Ab]\nMaging hanggang wakas\n[                   Db      Ab-A7]\nNitong buhay\n\nChorus (in D):\n[         D]\n    Dakila Ka, O Diyos\n[             G                 Em7]\nSa habang panahon\n[         A                                                   D]\nKatapatan Mo’y matibay na sandigan\n[              G             A]\nSa bawat pighati’t tagumpay\n[    F#m            Bm]\nMan ay naroon\n[           G                  A]\n    Daluyan ng pag-asa kung\n[        F#m               Bm]\n    Kailanga’y hinahon\n[             G                A]\nPag-ibig Mo’y alay sa ‘min\n[       F#m                          Bm]\nNoon hanggang ngayon\n[        G           A         D]\nDaki  -  la Ka, O Diyos\n[   G    A             D]\nDakila Ka, O Diyos"
 }
 ],
 "pages": [
@@ -3838,6 +3846,11 @@
 "ref": "",
 "title": "Banal Mong Tahanan",
 "page": "284"
+},
+{
+"ref": "",
+"title": "Dakilang Katapatan",
+"page": "285"
 }
 ]
 },
@@ -4345,6 +4358,10 @@
 {
 "title": "Credo",
 "page": "88"
+},
+{
+"title": "Dakilang Katapatan",
+"page": "285"
 },
 {
 "title": "Dalan Han Pagkaurusa",
