@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261229142608",
+"version": "20261231020855",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2218,6 +2218,14 @@
 "ref": "Pagdayaw no. 273",
 "book": true,
 "lyrics": "A. KYRIE\n\n[    D-G-D-G-D Em-A7-D]\n   Kýri———–e, e—–léison.\n[    D-G-D-G-D Em-A7-D]\n   Kýri———–e, e—–léison.\n[   D-G-D     Em-A7-D]\n   Christe,   e—léison.\n[   D-G-D     Em-A7-D]\n   Christe,   e—léison.\n[    D-G-D-G-D  Em-A-D]\n   Kýri———–-e, e—léison.\n[    D-G-D-G-D-G-D Em-A-D]\n   Kýri———–——–e, e—léison.\nB. GLORIA\n\n[   D                 A   D   D          G-D]\n   Et in terra pax homínibus bonæ voluntátis.\n[        G  D    G            D]\n   Laudámus te. Benedícimus te.\n[   D                     G  D]\n   Adorámus te. Glorificámus te.\n[           G        D                         A-D]\n   Grátias ágimus tibi propter magnam glóriam tuam.\n[   D            A      D]\n   Dómine Deus, Rex cæléstis,\n[    D         G      D]\n   Deus Pater omnípotens.\n[   D                      G          D]\n   Dómine Fili unigénite, Jesu Christe.\n[   G        D                      A  D]\n   Dómine Deus, Agnus Dei, Fílius Patris.\n[                  D    G-D     D       A D]\n   Qui tollis peccáta mundi, Miserére nobis.\n[   G                  D]\n   Qui tollis peccáta mundi,\n[   D                      G   D]\n   Súscipe deprecatiónem nostrum.\n[        D                A  D             A D]\n   Qui sedes ad déxteram Patris, miserére nobis.\n[   G                    D]\n   Quóniam tu solus Sanctus.\n[   G              D]\n   Tu solus Dóminus. Tu solus Altíssimus,\n[   G          D             A   D]\n   Jesu Christe. Cum Sancto Spíritu, \n[             D   G-D     D-Em-A-D]\n   In glória Dei Patris. A———men.\nC. SANCTUS\n\n[    F       Bb   F    Gm-C-F]\n   Sanctus, Sanctus, Sa—nctus,\n[   F             Bb-F-Gm-C-7-F]\n   Dóminus Deus Sá————–baoth.\n[          F    C/E     Bb-F         C-F]\n   Pleni sunt cæli et te—rra glória tua.\n[      Bb F     Gm-C7-F]\n   Hosánna in excé——lsis.\n[          C/E     Bb-F               C]\n   Benedíctus qui venit in nómine Dómini.\n[      F-C-Dm      Bb-F-Gm-C7-F]\n   Hosá—–nna in exce—————lsis.\n\nD. AGNUS DEI\n\n[   F     Bb-F      Bb               F     F     Gm-F]\n   Agnus Dei, qui tollis peccáta mundi: miserére nobis.\n[         C         F         Bb     F       F  Gm-F]\n   Agnus Dei, qui tollis peccáta mundi: miserére nobis.\n[   F     Bb-F      Bb               F]\n   Agnus Dei, qui tollis peccáta mundi:\n[         F     Gm-F]\n   Dona nobis pa—cem."
+},
+{
+"num": "273d",
+"title": "Agnus Dei",
+"cat": "Latin Songs, etc.",
+"ref": "Pagdayaw no. 273d · Missa De Angelis (also in song 273)",
+"book": true,
+"lyrics": "[   F     Bb-F      Bb               F     F     Gm-F]\n   Agnus Dei, qui tollis peccáta mundi: miserére nobis.\n[         C         F         Bb     F       F  Gm-F]\n   Agnus Dei, qui tollis peccáta mundi: miserére nobis.\n[   F     Bb-F      Bb               F]\n   Agnus Dei, qui tollis peccáta mundi:\n[         F     Gm-F]\n   Dona nobis pa—cem."
 }
 ],
 "pages": [
@@ -3679,6 +3687,11 @@
 "ref": "",
 "title": "Missa De Angelis",
 "page": "273"
+},
+{
+"ref": "",
+"title": "Agnus Dei",
+"page": "273d"
 }
 ]
 },
@@ -3906,6 +3919,10 @@
 {
 "title": "Adoro Te Devote",
 "page": "266"
+},
+{
+"title": "Agnus Dei",
+"page": "273d"
 },
 {
 "title": "Ako An Balagon",
