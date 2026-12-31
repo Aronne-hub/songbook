@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231031902",
+"version": "20261231032216",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2274,6 +2274,14 @@
 "ref": "Pagdayaw no. 279 · Papuri Singers",
 "book": true,
 "lyrics": "Key: G · Capo: No capo\n\nVerse 1:\n[G         Bm         Em         C      Am      D]\nIto ang tinapay ng buhay, Kanin mo't   makibahagi\n[G         Bm         Em          C       Am-D]\nIto ang tinapay ng buhay, Kanin mo't makiisa\n\nChorus 1:\n[     G        Bm       Em          C          D]\nIyan ang katawang nabayubay, upang ikaw ay mabuhay\n[     G        Bm       Em         C]\nIyan ang katawang naghirap, Upang iyong kamtan\n[     Am-D              G]\nAng buhay na walang hanggan\n\nVerse 2:\n[G         Bm         Em         C     Am       D]\nIto ang saro ng bagong tipan, Inumin mo't   makibahagi\n[G         Bm         Em          C       Am-D]\nIto ang saro ng bagong tipan, Inumin mo't makiisa\n\nChorus 2:\n[     G        Bm       Em          C          D]\nIyan ang dugong dumanak, upang ikaw ay luminis\n[     G        Bm       Em         C]\nIyan ang dugo ni Kristo, na para sa iyo\n[     Am-D              G]\nDoon sa kalbaryo ay tumigis\n\nVerse 3:\n[G         Bm         Em         C     Am       D]\nIto ang tinapay ng buhay, Ito ang saro ng bagong tipan\n[G         Bm         Em          C       Am-D]\nIyan ang katawang nabayubay, Iyan ang dugong itinigis\n\nChorus 3:\n[     G        Bm       Em          C          D]\nIto ang aking patunay, ako'y kasama Niyang namatay\n[     G        Bm       Em        C     Am-D        G]\nIto ang aking ipahahayag, na magbabalik si Hesus na buhay"
+},
+{
+"num": "280",
+"title": "Tanda Ng Kaharian Ng Diyos",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 280",
+"book": true,
+"lyrics": "Capo: No capo\nIntro: G F#7 Bm Gm D A7 D A\n\nChorus:\n[       D    G       D  G]\nHumayo na't ipahayag\n[        D       G     Am7     D]\nkanyang pagkalinga't habag\n[ G         F#7         Bm7      Gm]\nIsabuhay pag-ibig at katarungan\n[    D/A       Asus   D]\ntanda ng kanyang kaharian\n\nVerse 1:\n[        Em   A         D]\nSa panahong tigang ang lupa\n[        Em       A7   D]\nSa panahong ang ani sagana\n[        F#m7      B7      E     A]\nSa panahon ng digmaan at kaguluhan\n[        F#m7      B7    A]\nSa panahon ng kapayapaan\n\nChorus:\n[       D    G       D  G]\nHumayo na't ipahayag\n[        D       G     Am7     D]\nkanyang pagkalinga't habag\n[ G         F#7         Bm7      Gm]\nIsabuhay pag-ibig at katarungan\n[    D/A       Asus   D]\ntanda ng kanyang kaharian\n\nVerse 2:\n[        Em   A       D]\nAng mga dakila't dukha\n[        Em       A7   D]\nAng banal at makasalanan\n[        F#m7      B7      E     A]\nAng bulag at lumpo ang api at sugatan\n[        F#m7      B7    A]\nAng lahat ay inaanyayahan\n\nChorus:\n[       D    G       D  G]\nHumayo na't ipahayag\n[        D       G     Am7     D]\nkanyang pagkalinga't habag\n[ G         F#7         Bm7      Gm]\nIsabuhay pag-ibig at katarungan\n[    D/A       Asus   D]\ntanda ng kanyang kaharian\n\nVerse 3:\n[        Em   A         D]\nSa aming pagdadalamhati\n[        Em       A7   D]\nSa aming pagbibigay puri\n[        F#m7      B7      E     A]\nAno pa mang pagtangis hapo't pasakit\n[        F#m7      B7    A]\nAng pangalan nya'y sinasambit\n\nChorus:\n[       D    G       D  G]\nHumayo na't ipahayag\n[        D       G     Am7     D]\nkanyang pagkalinga't habag\n[ G         F#7         Bm7      Gm]\nIsabuhay pag-ibig at katarungan\n[    D/A       Asus   D]\ntanda ng kanyang kaharian"
 }
 ],
 "pages": [
@@ -3773,6 +3781,11 @@
 "ref": "",
 "title": "Tinapay Ng Buhay",
 "page": "279"
+},
+{
+"ref": "",
+"title": "Tanda Ng Kaharian Ng Diyos",
+"page": "280"
 }
 ]
 },
@@ -5064,6 +5077,10 @@
 {
 "title": "Tagi Gad Hiya Ginoo",
 "page": "235"
+},
+{
+"title": "Tanda Ng Kaharian Ng Diyos",
+"page": "280"
 },
 {
 "title": "Tanging Alay",
