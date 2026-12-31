@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231030122",
+"version": "20261231030306",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2234,6 +2234,14 @@
 "ref": "Pagdayaw no. 274",
 "book": true,
 "lyrics": "Intro: C G/B Am Am/G Bb9 F/G G\n\nKoro:\n[   C     G/B              Am      C/G]\n   KUNIN AT TANGGAPIN ANG ALAY NA ITO\n[    F           C/E]\n   MGA BIYAYANG NAGMULA\n[      Dm        G7sus G7]\n   SA PAGPAPALA MO\n[    FM7            C/E]\n   TANDA NG BAWAT  PUSO\n[    E7sus        Am  D7sus D      C/G]\n   PAGKAT INIBIG MO      NGAYO'Y NANANALIG\n[    Gsus G7         C9 C]\n   NAGMAMA- HAL SA 'YO\n\nI.\n[    Am          Em7       F9        C]\n   TINAPAY NA NAGMULA SA BUTIL NG TRIGO\n[      Am        Dm7       G7sus   G G7sus]\n   PAGKAING NAGBIBIGAY NG BUHAY  MO\n[      Am        Em7]\n   AT ALAK NA NAGMULA\n[      Dm         G9       C9 C]\n   SA 'SANG TANGKAY NA  UBAS\n[   FM7     BbM7        G7sus G7]\n   INUMING NAGBIBIGAY LAKAS\n   (Koro)\n\nII.\n[    Am        Em7          F9         C]\n   LAHAT NG MGA LUNGKOT LIGAYA'T PAGSUBOK\n[    Am          Dm7       G7sus  G  G7sus]\n   LAHAT NG LAKAS AT KAHINAAN   KO\n[   Am       Em7           Dm       C9 C]\n   INAALAY KONG LAHAT BUONG PAGKATAO\n[   FM7    BbM7          G7sus  G7]\n   ITO AY ISUSUNOD SA 'YO\n   (Koro)\n\nIII.\n[       Am       Em7       F9     C]\n   ANG BAYANG INIBIG MO NGAYO'Y UMAAWIT\n[      Am        Dm7       G7sus   G  G7sus]\n   SA'YO AY SUMASAMBA'T NANANA-  LIG\n[    Am       Em7]\n   UMAASANG DIRINGGIN\n[       Dm      G9  C9 C]\n   ANG BAWAT DALA- NGIN\n[    FM7  BbM7          G7sus   A7sus+9]\n   SA ALAY NA ITO'Y NAKALAKIP\n\nKoro (in D):\n[   D     A/C#             Bm      F#m/A]\n   KUNIN AT TANGGAPIN ANG ALAY NA ITO\n[    G9          D/F#       C9/E   A7sus A7]\n   MGA BIYAYANG NAGMULA SA PAGPAPALA MO\n[    G9          D/F#]\n   TANDA NG BAWAT PUSO\n[    F#sus9  F#   Bm E7sus]\n   PAGKAT   I-NIBIG MO\n[    E      D/A            A7sus+9   Bm9  Bm E]\n   NGAYO'Y NANANALIG  NAGMAMAHAL SA 'YO\n[           D/A            A7sus A7 D]\n   NGAYO'Y NANANALIG  NAGMAMAHAL SA 'YO."
+},
+{
+"num": "275",
+"title": "Awit Ng Paghahangad",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 275",
+"book": true,
+"lyrics": "Capo: 2nd fret\nIntro: F C/E Dsus C\n       F C/E Dm Dm G\n\nVerse 1:\n[   C        G        Am        C]\nO Diyos Ikaw ang laging hanap,\n[  F           Em       Dsus2     G]\nLoob ko'y Ikaw ang tanging hangad.\n[   C        G               Am      C]\nNauuhaw akong parang tigang na lupa\n[  F           Em         Bb G]\nSa tubig ng ‘Yong pag-aaruga.\n\nVerse 2:\n[ C           G            Am     C]\nIka'y pagmamasdan sa dakong banal,\n[     F        Em       Dsus2         G]\nNang makita ko ang ‘Yong pagkarangal.\n[     C       G              Am        C]\nDadalangin akong nakataas aking kamay,\n[     F          Em          D          G]\nMagagalak na aawit ng papuring iaalay.\n\nChorus:\n[C/E   F      G]\nGunita ko'y Ikaw\n[  Em            Am]\nHabang nahihimlay\n[              Dm      G       C             C7]\nPagkat ang tulong Mo sa tuwina'y taglay.\n[   C/E    F     G             Em Am]\nSa lilim ng Iyong mga pakpak\n[ F   C/E     Bb           G]\nUmaawit akong buong galak.\n\nVerse 3:\n[ C           G            Am         C]\nAking kaluluwa'y kumakapit sa ‘Yo,\n[  F            Em      Dsus2          G]\nKaligtasa'y t'yak kong hawak Mo ako.\n[      C     G               Am               C]\nMagdiriwang ang hari ang Diyos S'yang dahilan.\n[       F          Em           D           G]\nAng sa Iyo ay nangakong galak yaong makakamtan.\n\nChorus:\n[C/E   F      G]\nGunita ko'y Ikaw\n[  Em            Am]\nHabang nahihimlay\n[              Dm      G       C             C7]\nPagkat ang tulong Mo sa tuwina'y taglay.\n[   C/E    F     G             Em Am]\nSa lilim ng Iyong mga pakpak\n[    F  C/E   Dm  C/E   F         C/E]\nUmaawit, Umaawit, Umaawit akong\n[  Dm G   F C/E  Dm G C]\nBuong galak."
 }
 ],
 "pages": [
@@ -3708,6 +3716,11 @@
 "ref": "",
 "title": "Unang Alay",
 "page": "274"
+},
+{
+"ref": "",
+"title": "Awit Ng Paghahangad",
+"page": "275"
 }
 ]
 },
@@ -4159,6 +4172,10 @@
 {
 "title": "Awit Han Kinabuhi",
 "page": "176"
+},
+{
+"title": "Awit Ng Paghahangad",
+"page": "275"
 },
 {
 "title": "Awiti An Ginoo",
