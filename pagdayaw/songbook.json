@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231034735",
+"version": "20261231035309",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2362,6 +2362,14 @@
 "ref": "Pagdayaw no. 290",
 "book": true,
 "lyrics": "Key: D · Capo: No capo\n\nVerse:\n[D         F#m        Bm]\nKay buti-buti mo, Panginoon\n[G            A]\nSa lahat ng oras\n[G          A]\nSa bawat araw\n[D            F#m           Bm]\nIka’y laging tapat kung magmahal\n[G]\nAng iyong kaawa'y\n[A              D    A]\nMagpawalang-hanggan\n\nChorus:\n[       G     A         D]\nPinupuri, sinasamba kita\n[            G   A      Bm]\nDakilang Diyos at Panginoon\n[        G                  A]\nTunay ngang ika’y walang katulad\n[         F#m         Bm]\nTunay ngang ika’y di nagbabago\n[ G                         A       D  A]\nMabuting Diyos na sa aki’y nagmamahal\n\nNotes:\nMagpawalang-hanggan - If you're going back to verse, use A. If you're going to the Chorus, use a D7.\nSame with \"Mabuting Diyos na sa aki’y nagmamahal\". Going to chorus again, use D7. Going to verse, use A."
+},
+{
+"num": "291",
+"title": "Sukdulang Biyaya",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 291",
+"book": true,
+"lyrics": "Key: D · Capo: No capo\nIntro: D Bm G A\n\nVerse:\n[D                    Bm]\nHabang hindi karapat dapat\n[                 G                      D]\nPag-ukulan ng habag at wagas mong pagsinta.\n[D                     Bm]\nHabang walang kakayanang\n[                    G                    D   A]\nMasuklian ka ng mabuti sa lahat mong ginawa.\n\nPre-Chorus:\n[        Bm   A      G             A]\nNiyakap Mo ako sa aking karumihan.\n[       Bm   A       G            A]\nInibig Mo ako ng di kayang tumbasan\n\nChorus:\n[      D              Bm]\nO Diyos ng katarungan at katuwiran\n[ G                A]\nNa kahit minsa'y di nabahiran\n[ F#m             Bm]\nAng kabanala't kaluwalhatian\n[  Em         F#m      G       A]\nSalamat sa sukdulang biyaya Mo.\n\n[      D              Bm]\nO Diyos ng Pag ibig na mas\n[          G               A          F#m]\nMalawak pa kaysa aking mga pagkakasala.\n[              Bm]\nHigit pa sa buhay ko\n[     Em        A              D]\nSalamat sa Sukdulang biyaya Mo"
 }
 ],
 "pages": [
@@ -3916,6 +3924,11 @@
 "ref": "",
 "title": "Kay Buti-buti Mo, Panginoon",
 "page": "290"
+},
+{
+"ref": "",
+"title": "Sukdulang Biyaya",
+"page": "291"
 }
 ]
 },
@@ -5235,6 +5248,10 @@
 {
 "title": "Sugad Hin Tun-og",
 "page": "91"
+},
+{
+"title": "Sukdulang Biyaya",
+"page": "291"
 },
 {
 "title": "Tagi Gad Hiya Ginoo",
