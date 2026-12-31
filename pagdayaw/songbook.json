@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231031029",
+"version": "20261231031155",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2258,6 +2258,14 @@
 "ref": "Pagdayaw no. 277",
 "book": true,
 "lyrics": "Capo: No capo\n\nVerse:\n[D             D/C#        GM7]\nKung itong aming paglalayag\n[  D    D/F#         GM7]\nInabot ng pagkabagabag\n[  Em7          A]\nNawa'y mabanaagan ka\n[  F#m7        Bm    Em G/D    CM7 G/A]\nHinirang na tala ng    umaga\n\n[D           D/C#          GM7]\nKahit alon man ng pangamba\n[D         D/F#         GM7]\nDi alintana sapagkat naro'n ka\n[Em7          A]\nNi unos ng pighati\n[  F#m7    Bm  Em  G/D    CM7   G/A]\nAt kadiliman ng     gabi\n\nKoro:\n[   D    F#       Bm Am7]\nMaria sa puso ninuman\n[D7    GM7      Gdim7 D Am7]\nIka'y tala ng kalangitan\n[    D7      GM7              F#m7 Bm7]\nNingning mo ay walang pagmama- liw\n[        Em7          G/A   D]\nInang sinta, Inang ginigiliw\n\n[D             D/C#       GM7]\nTanglawan kami aming ina\n[D        D/F#          GM7]\nSa kalangitan naming pita\n[  Em7             A]\nNawa'y maging hantungang\n[  F#m7       Bm  Em   G/D CM7  G/A]\nPinakamimithing ka --- harian (KORO)"
+},
+{
+"num": "278",
+"title": "Salve Regina",
+"cat": "Latin Songs, etc.",
+"ref": "Pagdayaw no. 278",
+"book": true,
+"lyrics": "Capo: No capo\n\n[C                     F       C/E]\nSalve, Regina, mater misericordiae\n[Am      Dm    C/E                   G  C]\nVita, dulcedo, et spes nostra, salve\n[    G    C/E    F              Gsus4 G]\nAd te clamamus, exsules filii He-  vae\n[Am         Dm  Am      C/E             G]\nAd te suspiramus, gementes et flentes\n[F            G        C]\nIn hac lacrimarum valle.\n\n[G        C/E      F       G]\nEia, ergo, Advocata nostra,\n[C        Dm                C/E]\nIllos tuos misericordes oculos\n[    G           Am]\nAd nos converte\n[C/E    Am   C/E               F            G]\nEt Jesum, benedictum fructum ventris tui\n[C/E     F               Am   G   Am]\nNobis post hoc exsilium ostende\n[C/E  F C    C/E  F  G]\nO clemens, O    pia,\n[Am C/E Dm      C/E   F    G  C]\nO         dulcis Virgo Mari- a"
 }
 ],
 "pages": [
@@ -3726,6 +3734,11 @@
 "page": "273d"
 },
 {
+"ref": "",
+"title": "Salve Regina",
+"page": "278"
+},
+{
 "h": "Mga Awit sa Tagalog (Tagalog Songs)"
 },
 {
@@ -4894,6 +4907,10 @@
 {
 "title": "Salve Regina",
 "page": "254"
+},
+{
+"title": "Salve Regina",
+"page": "278"
 },
 {
 "title": "Sangkay",
