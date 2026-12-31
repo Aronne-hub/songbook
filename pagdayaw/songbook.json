@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231032655",
+"version": "20261231033011",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2298,6 +2298,14 @@
 "ref": "Pagdayaw no. 282",
 "book": true,
 "lyrics": "Key: D · Capo: No capo\nIntro: G - D/F# - Em - Em/D - Asus - A\n\nVerse:\n[    D            D/C#]\nAma namin sumasalangit ka,\n[       Bsus  B      Em]\nSambahin ang ngalan mo.\n[                     C/E]\nMapasaamin ang kaharian mo.\n[    A7          D   D/F#   G                     D/F#]\nSundin ang loob mo dito sa lupa para nang sa langit.\n[          G            D/F#   Em     A7        Bm   Bm/A]\nBigyan mo po kami ngayon ng aming kakanin sa araw araw;\n[    Em7 A7    F#  Bm   Bm/A Em7     A7]\nAt patawarin mo kami sa aming mga sala,\n[D/F# G                   D/F#           G          D/F#]\nPara nang pagpapatawad namin sa nagkakasalaan sa amin;\n[    Em7      A7      F#/A# Bm       Bm/G#]\nAt huwag mo kaming ipahin-tulot sa tukso---\n[     Em7       Em/D    Asus  A        D]\nAt iadya mo kami sa lahat      ng masama.\n\nOutro:\n[D/F# A/G      A7          D         D/F# A/G   A7      D  Bm]\nSapagka't sa iyo'y kaharian, kapangyarihan, at kapurihan\n[     Em     Asus  F#/A# Bm    Bm/A   Em      Asus        D]\nNgayon at magpa-kailan-man,      ngayon at magpakailanman"
+},
+{
+"num": "283",
+"title": "Sa Hapag Ng Panginoon",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 283",
+"book": true,
+"lyrics": "Capo: No capo\nIntro: G F#7 Bm Gm D A7 D G/A\n\nChorus:\n[     D       G/D    D/F# A]\nSa hapag ng Panginoon\n[      D          G/D     Am7  C/D]\nBuong bayan ngayo’y natitipon\n[ G          F#7      Bm7    Gm7/Bb]\nUpang pagsaluhan ang kaligtasan\n[    D/A     Asus4   D]\nHandog ng Diyos sa tanan\n\nVerse:\n[        Em   A         D    Bm]\nSa panahong tigang ang lupa\n[        Em       A7    D]\nSa panahong ang ani’y sagana\n[        F#m7      B7      E       A/C#]\nSa panahon ng digmaan at  kaguluhan\n[        F#m7      B7 G/A]\nSa panahon ng kapayapaan\n\nChorus:\n[     D       G/D    D/F# A]\nSa hapag ng Panginoon\n[      D          G/D     Am7  C/D]\nBuong bayan ngayo’y natitipon\n[ G          F#7      Bm7    Gm7/Bb]\nUpang pagsaluhan ang kaligtasan\n[    D/A     Asus4   D]\nHandog ng Diyos sa tanan\n[ G          F#7      Bm7    Gm7/Bb]\nUpang pagsaluhan ang kaligtasan\n[    D/A     Asus4   D]\nHandog ng Diyos sa tanan"
 }
 ],
 "pages": [
@@ -3812,6 +3820,11 @@
 "ref": "",
 "title": "Ama Namin",
 "page": "282"
+},
+{
+"ref": "",
+"title": "Sa Hapag Ng Panginoon",
+"page": "283"
 }
 ]
 },
@@ -4951,6 +4964,10 @@
 {
 "title": "Regina Cæli",
 "page": "256"
+},
+{
+"title": "Sa Hapag Ng Panginoon",
+"page": "283"
 },
 {
 "title": "Salamat Mahal Nga Diyos",
