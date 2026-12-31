@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231030306",
+"version": "20261231030459",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2242,6 +2242,14 @@
 "ref": "Pagdayaw no. 275",
 "book": true,
 "lyrics": "Capo: 2nd fret\nIntro: F C/E Dsus C\n       F C/E Dm Dm G\n\nVerse 1:\n[   C        G        Am        C]\nO Diyos Ikaw ang laging hanap,\n[  F           Em       Dsus2     G]\nLoob ko'y Ikaw ang tanging hangad.\n[   C        G               Am      C]\nNauuhaw akong parang tigang na lupa\n[  F           Em         Bb G]\nSa tubig ng ‘Yong pag-aaruga.\n\nVerse 2:\n[ C           G            Am     C]\nIka'y pagmamasdan sa dakong banal,\n[     F        Em       Dsus2         G]\nNang makita ko ang ‘Yong pagkarangal.\n[     C       G              Am        C]\nDadalangin akong nakataas aking kamay,\n[     F          Em          D          G]\nMagagalak na aawit ng papuring iaalay.\n\nChorus:\n[C/E   F      G]\nGunita ko'y Ikaw\n[  Em            Am]\nHabang nahihimlay\n[              Dm      G       C             C7]\nPagkat ang tulong Mo sa tuwina'y taglay.\n[   C/E    F     G             Em Am]\nSa lilim ng Iyong mga pakpak\n[ F   C/E     Bb           G]\nUmaawit akong buong galak.\n\nVerse 3:\n[ C           G            Am         C]\nAking kaluluwa'y kumakapit sa ‘Yo,\n[  F            Em      Dsus2          G]\nKaligtasa'y t'yak kong hawak Mo ako.\n[      C     G               Am               C]\nMagdiriwang ang hari ang Diyos S'yang dahilan.\n[       F          Em           D           G]\nAng sa Iyo ay nangakong galak yaong makakamtan.\n\nChorus:\n[C/E   F      G]\nGunita ko'y Ikaw\n[  Em            Am]\nHabang nahihimlay\n[              Dm      G       C             C7]\nPagkat ang tulong Mo sa tuwina'y taglay.\n[   C/E    F     G             Em Am]\nSa lilim ng Iyong mga pakpak\n[    F  C/E   Dm  C/E   F         C/E]\nUmaawit, Umaawit, Umaawit akong\n[  Dm G   F C/E  Dm G C]\nBuong galak."
+},
+{
+"num": "276",
+"title": "Tanging Alay",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 276",
+"book": true,
+"lyrics": "Capo: No capo\n\nVerse 1:\n[D            Em A               D]\nSalamat sa Iyo aking Panginoong Hesus\n[             Em A             D     Am D7]\nAko'y inibig Mo at inangking lubos\n\nChorus:\n[                  G              A]\nAng tanging alay ko sayo aking Ama\n[                 F#m             Bm]\nAng buong buhay ko puso't kaluluwa\n[             Em              A]\nDi na makaya na makapagkaloob\n[             D]\nMamahaling hiyas ni gintong nilukob\n[             G                          A]\nAng aking dalanging o Diyos ay tanggapin\n[                  F#m              Bm]\nAng tanging alay ko nawa ay gamitin\n[            Em                A]\nIto lamang Ama wala ng iba pa\n[               D]\nAkong hinihiling\n\nVerse 2:\n[D              Em A                    D]\nDi ko akalain na ako ay binigyan pansin\n[                Em A                 D D7]\nAng taong tulad ko, di dapat mahalin\n\nChorus:\n[                  G              A]\nAng tanging alay ko sayo aking Ama\n[                 F#m             Bm]\nAng buong buhay ko puso't kaluluwa\n[             Em              A]\nDi na makaya na makapagkaloob\n[             D]\nMamahaling hiyas ni gintong nilukob\n[             G                          A]\nAng aking dalanging o Diyos ay tanggapin\n[                  F#m              Bm]\nAng tanging alay ko nawa ay gamitin\n[            Em                A]\nIto lamang Ama wala ng iba pa\n[               D]\nAkong hinihiling\n\nVerse 3:\n[D              Em  A                       D]\nAking hinihintay ang Iyong pagbabalik, Hesus\n[               Em   A               D D7]\nAng makapiling Ka ay ligayang lubos\n\nChorus:\n[                  G              A]\nAng tanging alay ko sayo aking Ama\n[                 F#m             Bm]\nAng buong buhay ko puso't kaluluwa\n[             Em              A]\nDi na makaya na makapagkaloob\n[             D]\nMamahaling hiyas ni gintong nilukob\n[             G                          A]\nAng aking dalanging o Diyos ay tanggapin\n[                  F#m              Bm]\nAng tanging alay ko nawa ay gamitin\n[            Em                A]\nIto lamang Ama wala ng iba pa\n[               D]\nAkong hinihiling"
 }
 ],
 "pages": [
@@ -3721,6 +3729,11 @@
 "ref": "",
 "title": "Awit Ng Paghahangad",
 "page": "275"
+},
+{
+"ref": "",
+"title": "Tanging Alay",
+"page": "276"
 }
 ]
 },
@@ -5004,6 +5017,10 @@
 {
 "title": "Tagi Gad Hiya Ginoo",
 "page": "235"
+},
+{
+"title": "Tanging Alay",
+"page": "276"
 },
 {
 "title": "Tantum Ergo",
