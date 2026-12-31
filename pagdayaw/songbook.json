@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231034203",
+"version": "20261231034350",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2338,6 +2338,14 @@
 "ref": "Pagdayaw no. 287",
 "book": true,
 "lyrics": "Capo: No capo\nIntro: DM7 G DM7 G\n\nVerse 1:\n[  D                DM7      Em7   A7]\nO Diyos salamat po sa kabutihan mo\n[     Em          A              D      A]\nAng buhay kong ito'y, iyong binago\n[    D             DM7          Em    A7sus4 A7]\nAng dati kong buhay puno ng dusa\n[  Em             A                   D      Am7   D7]\nDahil sa iyo o Diyos, nabuhay ang pag- asa\n\nCoda:\n[   G      Gm         F#m       B7]\nDi ko maihayag taos pusong pasalamat\n[     Em         E7            A7sus4   A7]\nsa mga biyaya mong laging natatanggap\n\nVerse 2:\n[  D                DM7       Em7     A7]\nO Diyos salamat po sa pag-iingat mo\n[   Em       A            D       Am7   D7]\nAt sa tagumpay na aking natatamo\n\nCoda:\n[G           Gm         F#m       B7]\nSa lahat ng araw, pupurihin ko'y ikaw\n[  Em                 A           D7]\nSalamat o Diyos sa iyong kabutihan\n\nCoda:\n[   G      Gm         F#m          Bsus B]\nDi ko maihayag taos pusong pasalamat\n[     Em         E7               A7sus4   A7]\nsa mga biyaya mong laging natatanggap\n\nVerse 2:\n[  D                DM7       Em7     A7]\nO Diyos salamat po sa pag- iingat mo\n[   Em       A            D       Am7   D7]\nAt sa tagumpay na aking natatamo\n\nCoda:\n[G           Gm         F#m       B7]\nSa lahat ng araw, pupurihin ko'y ikaw\n[  Em                 A            F#m B7]\nSalamat o Diyos sa 'yong kabutihan\n[  Em                 A]\nSalamat o Diyos sa 'yong kabutihan"
+},
+{
+"num": "288",
+"title": "Kublihan",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 288 · Hope Filipino Worship",
+"book": true,
+"lyrics": "Capo: No capo\n\nVerse:\n[       D              A              G         D]\nSa pangamba at suliranin Panalangin ko’y dinggin\n[   D        A/C#                    G        A]\nSa pagsubok at takot Ikaw ang kakapitan ko Ikaw\n[ G          A]\nang tatawagin ko\n\nChorus 1:\n[         D             G         Bm            A]\nKublihan ko, Oh Panginoon Magtitiwala ako Sa’yo\n[   D/F#          G                A]\nItago mo sa lilim ng ‘Yong kalinga\n\nChorus 2:\n[         D              G        Bm            A]\nTagapagtangol sa bawat oras Nananatili kang tapat\n[  D/F#         G                  A]\nItago mo sa lilim ng ‘yong Kalinga\n\nBridge:\n[          G]\nHesus ika’y tapat\n[          A]\nDugo Mo ay sapat\n[          Bm]\nDala’y kaligtasan\n[              A]\nBuhay na walang hanggan"
 }
 ],
 "pages": [
@@ -3877,6 +3885,11 @@
 "ref": "",
 "title": "Taos Pusong Pasasalamat",
 "page": "287"
+},
+{
+"ref": "",
+"title": "Kublihan",
+"page": "288"
 }
 ]
 },
@@ -4740,6 +4753,10 @@
 {
 "title": "Kordero Han Diyos",
 "page": "169"
+},
+{
+"title": "Kublihan",
+"page": "288"
 },
 {
 "title": "Kyrie",
