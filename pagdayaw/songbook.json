@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231033011",
+"version": "20261231033434",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2306,6 +2306,14 @@
 "ref": "Pagdayaw no. 283",
 "book": true,
 "lyrics": "Capo: No capo\nIntro: G F#7 Bm Gm D A7 D G/A\n\nChorus:\n[     D       G/D    D/F# A]\nSa hapag ng Panginoon\n[      D          G/D     Am7  C/D]\nBuong bayan ngayo’y natitipon\n[ G          F#7      Bm7    Gm7/Bb]\nUpang pagsaluhan ang kaligtasan\n[    D/A     Asus4   D]\nHandog ng Diyos sa tanan\n\nVerse:\n[        Em   A         D    Bm]\nSa panahong tigang ang lupa\n[        Em       A7    D]\nSa panahong ang ani’y sagana\n[        F#m7      B7      E       A/C#]\nSa panahon ng digmaan at  kaguluhan\n[        F#m7      B7 G/A]\nSa panahon ng kapayapaan\n\nChorus:\n[     D       G/D    D/F# A]\nSa hapag ng Panginoon\n[      D          G/D     Am7  C/D]\nBuong bayan ngayo’y natitipon\n[ G          F#7      Bm7    Gm7/Bb]\nUpang pagsaluhan ang kaligtasan\n[    D/A     Asus4   D]\nHandog ng Diyos sa tanan\n[ G          F#7      Bm7    Gm7/Bb]\nUpang pagsaluhan ang kaligtasan\n[    D/A     Asus4   D]\nHandog ng Diyos sa tanan"
+},
+{
+"num": "284",
+"title": "Banal Mong Tahanan",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 284",
+"book": true,
+"lyrics": "Key: C · Capo: No capo\nIntro: CM7 - C/E - G/F - Em - C/F - C/E - C/D - Gsus - G\n      (F - E - D - C - B - A - G) Bass\n\nVerse:\n[    C                       Am]\nAng puso ko ay dinudulog sa Iyo\n[  F                    G]\nNagpapakumbaba, nagsusumamo\n[       F     G    Em         Am]\nPagindapatin Mo Ikaw ay mamasdan\n[      Dm           F          G]\nMakaniig Ka at sa Iyo ay pumisan\n\n(Ulitin Talata)\n\nChorus:\n[        C]\nLoobin Mong ang buhay ko’y\n[           Em          Am]\nMaging banal Mong tahanan\n[          Dm         Dm/C           Bb G]\nLuklukan ng Iyong wagas na pagsinta\n[        C]\nDaluyan ng walang hanggang\n[       Em          Am]\nMga papuri’t pagsamba\n[        Dm]\nMaghari ka O Diyos\n[  G             C]\nNgayon at kailanman"
 }
 ],
 "pages": [
@@ -3825,6 +3833,11 @@
 "ref": "",
 "title": "Sa Hapag Ng Panginoon",
 "page": "283"
+},
+{
+"ref": "",
+"title": "Banal Mong Tahanan",
+"page": "284"
 }
 ]
 },
@@ -4304,6 +4317,10 @@
 {
 "title": "Balikbalikon Ta Ha Pag-awit",
 "page": "85"
+},
+{
+"title": "Banal Mong Tahanan",
+"page": "284"
 },
 {
 "title": "Birhen Maria, Amon Darangpanan",
