@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231034538",
+"version": "20261231034735",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2354,6 +2354,14 @@
 "ref": "Pagdayaw no. 289",
 "book": true,
 "lyrics": "Key: D · Capo: No capo\n\nVerse:\n[D         A]\nAwitin ko man\n[         Bm        A]\nLahat ng awit sa mundo\n[      G          Em]\nAy di kayang ilarawan\n[         Asus4  A]\nAng Kadakilaan Mo\n[       G              A]\nKulang ang lahat ng tula\n[          F#m         Bm]\nKulang maging mga salita\n[      G]\nUpang ihayag\n[    Em         A]\nAng kabutihan Mo\n\nChorus:\n[            D     D/F#]\nWala kang katulad\n[          G         A]\nWala nang hihigit sayo\n[            D     D/F#]\nWala kang katulad\n[          G          A]\nWala nang papantay sayo\n[         F#m            Bm]\nIkaw ang Diyos noon pa man\n[            F#m         Bm]\nMaging ngayon at kailanman\n[          G]\nSa habang panahon\n[  A         D]\nWala Kang katulad\n\nOutro:\n[          G       A]\nSa habang panahon\n[          F#m     Bm]\nSa habang panahon\n[          G]\nSa habang panahon\n[  A         D]\nWala Kang katulad"
+},
+{
+"num": "290",
+"title": "Kay Buti-buti Mo, Panginoon",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 290",
+"book": true,
+"lyrics": "Key: D · Capo: No capo\n\nVerse:\n[D         F#m        Bm]\nKay buti-buti mo, Panginoon\n[G            A]\nSa lahat ng oras\n[G          A]\nSa bawat araw\n[D            F#m           Bm]\nIka’y laging tapat kung magmahal\n[G]\nAng iyong kaawa'y\n[A              D    A]\nMagpawalang-hanggan\n\nChorus:\n[       G     A         D]\nPinupuri, sinasamba kita\n[            G   A      Bm]\nDakilang Diyos at Panginoon\n[        G                  A]\nTunay ngang ika’y walang katulad\n[         F#m         Bm]\nTunay ngang ika’y di nagbabago\n[ G                         A       D  A]\nMabuting Diyos na sa aki’y nagmamahal\n\nNotes:\nMagpawalang-hanggan - If you're going back to verse, use A. If you're going to the Chorus, use a D7.\nSame with \"Mabuting Diyos na sa aki’y nagmamahal\". Going to chorus again, use D7. Going to verse, use A."
 }
 ],
 "pages": [
@@ -3903,6 +3911,11 @@
 "ref": "",
 "title": "Wala Kang Katulad",
 "page": "289"
+},
+{
+"ref": "",
+"title": "Kay Buti-buti Mo, Panginoon",
+"page": "290"
 }
 ]
 },
@@ -4702,6 +4715,10 @@
 {
 "title": "Kasingkasing Ko Nagdadayaw",
 "page": "56"
+},
+{
+"title": "Kay Buti-buti Mo, Panginoon",
+"page": "290"
 },
 {
 "title": "Kay Kita Usa La",
