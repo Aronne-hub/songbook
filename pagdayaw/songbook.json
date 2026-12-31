@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231034002",
+"version": "20261231034203",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2330,6 +2330,14 @@
 "ref": "Pagdayaw no. 286 · Papuri Singers",
 "book": true,
 "lyrics": "Key: D · Capo: No capo\nIntro: D Bm G\n\nVerse 1:\n[D]\nIkaw lang ang pag-asa ko\n[Bm]\nTanging ikaw ang buhay ko,\n[G]\nHesus\n[Em]\nKahit may suliranin man\n[A]\npalagi kong aawitan\n[G              D  D7]\nikaw lamang\n\nChorus:\n[          G     A      F#m    Bm]\nKahit kailan di ka nagkulang\n[G                A             D  D7]\nBiyaya mo sa aki'y laging laan\n[          G      A       F#m   Bm]\npag-ibig mo sa aki'y walang hanggan\n[G      A               D]\ninibig mo ako noon pa man\n\nVerse 2:\n[D]\nKaya't ika'y sasambahin\n[Bm                      G]\npaligid man ay magdilim Hesus\n[Em]\nKahit ako'y nangangamba\n[A]\nbasta't ikaw ay kasama\n[G          D  D7]\npanatag na\n\nChorus:\n[   G     A      F#m   Bm]\nKahit kailan di ka nagkulang\n[G                A             D  D7]\nBiyaya mo sa aki'y laging laan\n[          G      A       F#m   Bm]\npag-ibig mo sa aki'y walang hanggan\n[G              A      D]\ninibig mo ako noon pa man\n\nChorus:\n[          G     A      F#m    Bm]\nKahit kailan di ka nagkulang\n[G                A             D  D7]\nBiyaya mo sa aki'y laging laan\n[          G      A       F#m   Bm]\npag-ibig mo sa aki'y walang hanggan\n[G      A               D]\ninibig mo ako noon pa man\n\nBridge:\n[                  F G                   Em Am]\nPanginoon dakila Ka't tapat sa dalangin ko\n[  Dm                           G        C]\nAko'y inibig mo kahit ako ay ganito\n[                     F G           Em Am]\nWalang katapusan ang pagmamahal Mo\n[Dm                     G       C]\nWalang pinipili ang puso Mo\n\nChorus:\n[          G     A      F#m    Bm]\nKahit kailan di ka nagkulang\n[G                A             D  D7]\nBiyaya mo sa aki'y laging laan\n[          G      A       F#m   Bm]\npag-ibig mo sa aki'y walang hanggan\n[G      A               D]\ninibig mo ako noon pa man\n\nOutro:\n[G           A          D]\ninibig mo ako noon pa man"
+},
+{
+"num": "287",
+"title": "Taos Pusong Pasasalamat",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 287",
+"book": true,
+"lyrics": "Capo: No capo\nIntro: DM7 G DM7 G\n\nVerse 1:\n[  D                DM7      Em7   A7]\nO Diyos salamat po sa kabutihan mo\n[     Em          A              D      A]\nAng buhay kong ito'y, iyong binago\n[    D             DM7          Em    A7sus4 A7]\nAng dati kong buhay puno ng dusa\n[  Em             A                   D      Am7   D7]\nDahil sa iyo o Diyos, nabuhay ang pag- asa\n\nCoda:\n[   G      Gm         F#m       B7]\nDi ko maihayag taos pusong pasalamat\n[     Em         E7            A7sus4   A7]\nsa mga biyaya mong laging natatanggap\n\nVerse 2:\n[  D                DM7       Em7     A7]\nO Diyos salamat po sa pag-iingat mo\n[   Em       A            D       Am7   D7]\nAt sa tagumpay na aking natatamo\n\nCoda:\n[G           Gm         F#m       B7]\nSa lahat ng araw, pupurihin ko'y ikaw\n[  Em                 A           D7]\nSalamat o Diyos sa iyong kabutihan\n\nCoda:\n[   G      Gm         F#m          Bsus B]\nDi ko maihayag taos pusong pasalamat\n[     Em         E7               A7sus4   A7]\nsa mga biyaya mong laging natatanggap\n\nVerse 2:\n[  D                DM7       Em7     A7]\nO Diyos salamat po sa pag- iingat mo\n[   Em       A            D       Am7   D7]\nAt sa tagumpay na aking natatamo\n\nCoda:\n[G           Gm         F#m       B7]\nSa lahat ng araw, pupurihin ko'y ikaw\n[  Em                 A            F#m B7]\nSalamat o Diyos sa 'yong kabutihan\n[  Em                 A]\nSalamat o Diyos sa 'yong kabutihan"
 }
 ],
 "pages": [
@@ -3864,6 +3872,11 @@
 "ref": "",
 "title": "Di Ka Nagkulang",
 "page": "286"
+},
+{
+"ref": "",
+"title": "Taos Pusong Pasasalamat",
+"page": "287"
 }
 ]
 },
@@ -5191,6 +5204,10 @@
 {
 "title": "Tantum Ergo",
 "page": "250"
+},
+{
+"title": "Taos Pusong Pasasalamat",
+"page": "287"
 },
 {
 "title": "Tawag Han Panahon",
