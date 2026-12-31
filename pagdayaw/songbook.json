@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231032501",
+"version": "20261231032655",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2290,6 +2290,14 @@
 "ref": "Pagdayaw no. 281",
 "book": true,
 "lyrics": "Key: D · Capo: No capo\nIntro: D7 G D/F# Bm Em A7 D A7\n\n[    D                G  A7]\nAng puso ko'y nagpupuri\n[      D       A7    D]\nNagpupuri sa Panginoon\n[ D7        G     A      D   Bm]\nNagagalak ang aking Espiritu\n[            Em A7     D]\nSa 'king tagapagligtas\n\n[       D   A7      D]\nSapagkat nilingap Niya\n[      G      A7        D]\nKababaan ng Kaniyang alipin\n[  G      D/F#  Em     Bm]\nMapalad ang pangalan ko\n[    E7            A7]\nSa lahat ng mga bansa\n\n[    D                G  A7]\nAng puso ko'y nagpupuri\n[      D       A7    D]\nNagpupuri sa Panginoon\n[ D7        G     A      D   Bm]\nNagagalak ang aking Espiritu\n[            Em A7     D]\nSa 'king tagapagligtas\n\n[       D    A7        D]\nSapagkat gumawa ang Poon\n[     G     A7    D]\nNg mga dakilang bagay\n[    G      D/F#  Em Bm]\nBanal sa lupa't langit\n[      E7       A7]\nAng pangalan ng Panginoon\n\n[D                    G  A7]\nAng puso ko'y nagpupuri\n[      D       A7    D]\nNagpupuri sa Panginoon\n[ D7        G     A      D   Bm]\nNagagalak ang aking Espiritu\n[            Em A7     D]\nSa 'king tagapagligtas\n\n[      D    A7  D]\nLuwalhati sa Ama\n[     G      A7          D]\nSa Anak at Espiritu Santo\n[    G   D/F# Em    Bm]\nKapara noong unang-una\n[ E7               A7]\nNgayon at magpakailanman\n\n[D                    G  A7]\nAng puso ko'y nagpupuri\n[      D       A7    D]\nNagpupuri sa Panginoon\n[ D7        G     A      D   Bm]\nNagagalak ang aking Espiritu\n[            Em A7     D]\nSa 'king tagapagligtas\n\nCoda:\n[ D7        G     A      D   Bm]\nNagagalak ang aking Espiritu\n[            Em A7     D]\nSa 'king tagapagligtas"
+},
+{
+"num": "282",
+"title": "Ama Namin",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 282",
+"book": true,
+"lyrics": "Key: D · Capo: No capo\nIntro: G - D/F# - Em - Em/D - Asus - A\n\nVerse:\n[    D            D/C#]\nAma namin sumasalangit ka,\n[       Bsus  B      Em]\nSambahin ang ngalan mo.\n[                     C/E]\nMapasaamin ang kaharian mo.\n[    A7          D   D/F#   G                     D/F#]\nSundin ang loob mo dito sa lupa para nang sa langit.\n[          G            D/F#   Em     A7        Bm   Bm/A]\nBigyan mo po kami ngayon ng aming kakanin sa araw araw;\n[    Em7 A7    F#  Bm   Bm/A Em7     A7]\nAt patawarin mo kami sa aming mga sala,\n[D/F# G                   D/F#           G          D/F#]\nPara nang pagpapatawad namin sa nagkakasalaan sa amin;\n[    Em7      A7      F#/A# Bm       Bm/G#]\nAt huwag mo kaming ipahin-tulot sa tukso---\n[     Em7       Em/D    Asus  A        D]\nAt iadya mo kami sa lahat      ng masama.\n\nOutro:\n[D/F# A/G      A7          D         D/F# A/G   A7      D  Bm]\nSapagka't sa iyo'y kaharian, kapangyarihan, at kapurihan\n[     Em     Asus  F#/A# Bm    Bm/A   Em      Asus        D]\nNgayon at magpa-kailan-man,      ngayon at magpakailanman"
 }
 ],
 "pages": [
@@ -3799,6 +3807,11 @@
 "ref": "",
 "title": "Ang Puso Ko'y Nagpupuri",
 "page": "281"
+},
+{
+"ref": "",
+"title": "Ama Namin",
+"page": "282"
 }
 ]
 },
@@ -4090,6 +4103,10 @@
 {
 "title": "Aleluya, Pamati An Pulong",
 "page": "74"
+},
+{
+"title": "Ama Namin",
+"page": "282"
 },
 {
 "title": "Amay",
