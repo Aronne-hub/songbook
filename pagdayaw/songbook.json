@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231031559",
+"version": "20261231031902",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2266,6 +2266,14 @@
 "ref": "Pagdayaw no. 278",
 "book": true,
 "lyrics": "Capo: No capo\n\n[C                     F       C/E]\nSalve, Regina, mater misericordiae\n[Am      Dm    C/E                   G  C]\nVita, dulcedo, et spes nostra, salve\n[    G    C/E    F              Gsus4 G]\nAd te clamamus, exsules filii He-  vae\n[Am         Dm  Am      C/E             G]\nAd te suspiramus, gementes et flentes\n[F            G        C]\nIn hac lacrimarum valle.\n\n[G        C/E      F       G]\nEia, ergo, Advocata nostra,\n[C        Dm                C/E]\nIllos tuos misericordes oculos\n[    G           Am]\nAd nos converte\n[C/E    Am   C/E               F            G]\nEt Jesum, benedictum fructum ventris tui\n[C/E     F               Am   G   Am]\nNobis post hoc exsilium ostende\n[C/E  F C    C/E  F  G]\nO clemens, O    pia,\n[Am C/E Dm      C/E   F    G  C]\nO         dulcis Virgo Mari- a\n\nAfter the song (spoken, no chords):\nPRIEST: Ora pro nobis, sancta Dei Genitrix.\n   (Pray for us, O holy Mother of God.)\n★ PEOPLE: Ut digni efficiamur promissionibus Christi.\n   (That we may be made worthy of the promises of Christ.)\nPRIEST: Oremus.\n   (Let us pray.)"
+},
+{
+"num": "279",
+"title": "Tinapay Ng Buhay",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 279 · Papuri Singers",
+"book": true,
+"lyrics": "Key: G · Capo: No capo\n\nVerse 1:\n[G         Bm         Em         C      Am      D]\nIto ang tinapay ng buhay, Kanin mo't   makibahagi\n[G         Bm         Em          C       Am-D]\nIto ang tinapay ng buhay, Kanin mo't makiisa\n\nChorus 1:\n[     G        Bm       Em          C          D]\nIyan ang katawang nabayubay, upang ikaw ay mabuhay\n[     G        Bm       Em         C]\nIyan ang katawang naghirap, Upang iyong kamtan\n[     Am-D              G]\nAng buhay na walang hanggan\n\nVerse 2:\n[G         Bm         Em         C     Am       D]\nIto ang saro ng bagong tipan, Inumin mo't   makibahagi\n[G         Bm         Em          C       Am-D]\nIto ang saro ng bagong tipan, Inumin mo't makiisa\n\nChorus 2:\n[     G        Bm       Em          C          D]\nIyan ang dugong dumanak, upang ikaw ay luminis\n[     G        Bm       Em         C]\nIyan ang dugo ni Kristo, na para sa iyo\n[     Am-D              G]\nDoon sa kalbaryo ay tumigis\n\nVerse 3:\n[G         Bm         Em         C     Am       D]\nIto ang tinapay ng buhay, Ito ang saro ng bagong tipan\n[G         Bm         Em          C       Am-D]\nIyan ang katawang nabayubay, Iyan ang dugong itinigis\n\nChorus 3:\n[     G        Bm       Em          C          D]\nIto ang aking patunay, ako'y kasama Niyang namatay\n[     G        Bm       Em        C     Am-D        G]\nIto ang aking ipahahayag, na magbabalik si Hesus na buhay"
 }
 ],
 "pages": [
@@ -3760,6 +3768,11 @@
 "ref": "",
 "title": "Stella Maris",
 "page": "277"
+},
+{
+"ref": "",
+"title": "Tinapay Ng Buhay",
+"page": "279"
 }
 ]
 },
@@ -5071,6 +5084,10 @@
 {
 "title": "The Divine Praises",
 "page": "251"
+},
+{
+"title": "Tinapay Ng Buhay",
+"page": "279"
 },
 {
 "title": "Ubi Caritas",
