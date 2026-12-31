@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231035309",
+"version": "20261231035631",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2370,6 +2370,14 @@
 "ref": "Pagdayaw no. 291",
 "book": true,
 "lyrics": "Key: D · Capo: No capo\nIntro: D Bm G A\n\nVerse:\n[D                    Bm]\nHabang hindi karapat dapat\n[                 G                      D]\nPag-ukulan ng habag at wagas mong pagsinta.\n[D                     Bm]\nHabang walang kakayanang\n[                    G                    D   A]\nMasuklian ka ng mabuti sa lahat mong ginawa.\n\nPre-Chorus:\n[        Bm   A      G             A]\nNiyakap Mo ako sa aking karumihan.\n[       Bm   A       G            A]\nInibig Mo ako ng di kayang tumbasan\n\nChorus:\n[      D              Bm]\nO Diyos ng katarungan at katuwiran\n[ G                A]\nNa kahit minsa'y di nabahiran\n[ F#m             Bm]\nAng kabanala't kaluwalhatian\n[  Em         F#m      G       A]\nSalamat sa sukdulang biyaya Mo.\n\n[      D              Bm]\nO Diyos ng Pag ibig na mas\n[          G               A          F#m]\nMalawak pa kaysa aking mga pagkakasala.\n[              Bm]\nHigit pa sa buhay ko\n[     Em        A              D]\nSalamat sa Sukdulang biyaya Mo"
+},
+{
+"num": "292",
+"title": "Mananatili",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 292 · Tagalog Adaptation of STILL",
+"book": true,
+"lyrics": "Key: C · Capo: No capo\n\nVerse 1:\n[ C   G  Am      F D/F# G]\nIkaw lamang, Panginoon\n[C  G  Am     F       Dm  G]\nKaagapay, saan man naroon\n\nChorus:\n[C          F      G   C]\nSuliranin man ay dumating\n[              F         G       Am]\nIkaw lamang O Diyos ang sasambahin\n[           F    G    C]\nPanginoon ko sa'yo lamang\n[        F     G      C]\nMananatili kailan pa man\n\nVerse 2:\n[  C G   Am       F   D/F# G]\nKapahingahan, sa'yo nakamtan\n[  C   G   Am   F           Dm  G]\nKapangyarihan, Ikaw ang pinagmulan\n\nChorus:\n[C          F      G   C]\nSuliranin man ay dumating\n[              F         G       Am]\nIkaw lamang O Diyos ang sasambahin\n[           F    G    C]\nPanginoon ko sa'yo lamang\n[        F     G      C]\nMananatili kailan pa man\n\n[C          F      G   C]\nSuliranin man ay dumating\n[              F         G       Am]\nIkaw lamang O Diyos ang sasambahin\n[           F    G    C]\nPanginoon ko sa'yo lamang\n[        F     G      C]\nMananatili kailan pa man\n\nInstrumental: F G Am C\n\nVerse 3:\n[ C   G  Am      F D/F# G]\nIkaw lamang, Panginoon\n[C  G  Am     F       Dm  G]\nKaagapay, saan man naroon\n\nChorus:\n[C          F      G   C]\nSuliranin man ay dumating\n[              F         G       Am]\nIkaw lamang O Diyos ang sasambahin\n[           F    G    C]\nPanginoon ko sa'yo lamang\n[        F     G      C]\nMananatili kailan pa man\n\n[C          F      G   C]\nSuliranin man ay dumating\n[              F         G       Am]\nIkaw lamang O Diyos ang sasambahin\n[           F    G    C]\nPanginoon ko sa'yo lamang\n[        F     G      C]\nMananatili kailan pa man"
 }
 ],
 "pages": [
@@ -3929,6 +3937,11 @@
 "ref": "",
 "title": "Sukdulang Biyaya",
 "page": "291"
+},
+{
+"ref": "",
+"title": "Mananatili",
+"page": "292"
 }
 ]
 },
@@ -4944,6 +4957,10 @@
 {
 "title": "Mananabang Nga Pinili",
 "page": "248"
+},
+{
+"title": "Mananatili",
+"page": "292"
 },
 {
 "title": "Maranatha!",
