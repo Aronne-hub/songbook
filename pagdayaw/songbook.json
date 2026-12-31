@@ -1,6 +1,6 @@
 {
 "songbook": 1,
-"version": "20261231030459",
+"version": "20261231030626",
 "book": "Pagdayaw",
 "songs": [
 {
@@ -2250,6 +2250,14 @@
 "ref": "Pagdayaw no. 276",
 "book": true,
 "lyrics": "Capo: No capo\n\nVerse 1:\n[D            Em A               D]\nSalamat sa Iyo aking Panginoong Hesus\n[             Em A             D     Am D7]\nAko'y inibig Mo at inangking lubos\n\nChorus:\n[                  G              A]\nAng tanging alay ko sayo aking Ama\n[                 F#m             Bm]\nAng buong buhay ko puso't kaluluwa\n[             Em              A]\nDi na makaya na makapagkaloob\n[             D]\nMamahaling hiyas ni gintong nilukob\n[             G                          A]\nAng aking dalanging o Diyos ay tanggapin\n[                  F#m              Bm]\nAng tanging alay ko nawa ay gamitin\n[            Em                A]\nIto lamang Ama wala ng iba pa\n[               D]\nAkong hinihiling\n\nVerse 2:\n[D              Em A                    D]\nDi ko akalain na ako ay binigyan pansin\n[                Em A                 D D7]\nAng taong tulad ko, di dapat mahalin\n\nChorus:\n[                  G              A]\nAng tanging alay ko sayo aking Ama\n[                 F#m             Bm]\nAng buong buhay ko puso't kaluluwa\n[             Em              A]\nDi na makaya na makapagkaloob\n[             D]\nMamahaling hiyas ni gintong nilukob\n[             G                          A]\nAng aking dalanging o Diyos ay tanggapin\n[                  F#m              Bm]\nAng tanging alay ko nawa ay gamitin\n[            Em                A]\nIto lamang Ama wala ng iba pa\n[               D]\nAkong hinihiling\n\nVerse 3:\n[D              Em  A                       D]\nAking hinihintay ang Iyong pagbabalik, Hesus\n[               Em   A               D D7]\nAng makapiling Ka ay ligayang lubos\n\nChorus:\n[                  G              A]\nAng tanging alay ko sayo aking Ama\n[                 F#m             Bm]\nAng buong buhay ko puso't kaluluwa\n[             Em              A]\nDi na makaya na makapagkaloob\n[             D]\nMamahaling hiyas ni gintong nilukob\n[             G                          A]\nAng aking dalanging o Diyos ay tanggapin\n[                  F#m              Bm]\nAng tanging alay ko nawa ay gamitin\n[            Em                A]\nIto lamang Ama wala ng iba pa\n[               D]\nAkong hinihiling"
+},
+{
+"num": "277",
+"title": "Stella Maris",
+"cat": "Mga Awit sa Tagalog (Tagalog Songs)",
+"ref": "Pagdayaw no. 277",
+"book": true,
+"lyrics": "Capo: No capo\n\nVerse:\n[D             D/C#        GM7]\nKung itong aming paglalayag\n[  D    D/F#         GM7]\nInabot ng pagkabagabag\n[  Em7          A]\nNawa'y mabanaagan ka\n[  F#m7        Bm    Em G/D    CM7 G/A]\nHinirang na tala ng    umaga\n\n[D           D/C#          GM7]\nKahit alon man ng pangamba\n[D         D/F#         GM7]\nDi alintana sapagkat naro'n ka\n[Em7          A]\nNi unos ng pighati\n[  F#m7    Bm  Em  G/D    CM7   G/A]\nAt kadiliman ng     gabi\n\nKoro:\n[   D    F#       Bm Am7]\nMaria sa puso ninuman\n[D7    GM7      Gdim7 D Am7]\nIka'y tala ng kalangitan\n[    D7      GM7              F#m7 Bm7]\nNingning mo ay walang pagmama- liw\n[        Em7          G/A   D]\nInang sinta, Inang ginigiliw\n\n[D             D/C#       GM7]\nTanglawan kami aming ina\n[D        D/F#          GM7]\nSa kalangitan naming pita\n[  Em7             A]\nNawa'y maging hantungang\n[  F#m7       Bm  Em   G/D CM7  G/A]\nPinakamimithing ka --- harian (KORO)"
 }
 ],
 "pages": [
@@ -3734,6 +3742,11 @@
 "ref": "",
 "title": "Tanging Alay",
 "page": "276"
+},
+{
+"ref": "",
+"title": "Stella Maris",
+"page": "277"
 }
 ]
 },
@@ -5001,6 +5014,10 @@
 {
 "title": "Semana Santa: Passion Sunday",
 "page": "61a"
+},
+{
+"title": "Stella Maris",
+"page": "277"
 },
 {
 "title": "Sto. Niño, Gugma Ko",
